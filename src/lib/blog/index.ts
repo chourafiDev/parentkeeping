@@ -1,9 +1,13 @@
 // The "Guides" blog (Shopify-style URLs: /blogs/guides/<slug>).
 // Post copy is word for word from the Phase 1 blog docs.
 
+import { twentyFourHourCare } from "./24-hour-care-at-home";
+import { caringForParentsAtHome } from "./caring-for-elderly-parents-at-home";
+import { caregiverBurnout } from "./caregiver-burnout";
 import { costOfInHomeCare } from "./cost-of-in-home-care";
 import { dementiaDistraction } from "./dementia-distraction";
 import { getPaidCaringForParent } from "./get-paid-caring-for-parent";
+import { powerOfAttorney } from "./power-of-attorney-for-elderly-parent";
 import { manageMultipleMedications } from "./manage-multiple-medications";
 import { thingsNotToSay } from "./things-not-to-say";
 import type { Post } from "./types";
@@ -20,10 +24,13 @@ export const BLOG = {
   },
 };
 
-/** Newest first; on a tie, this order. */
-export const POSTS: Post[] = [getPaidCaringForParent, manageMultipleMedications, dementiaDistraction, costOfInHomeCare, thingsNotToSay].sort((a, b) =>
-  b.publishedAt.localeCompare(a.publishedAt),
+/** The pillar guide first, then newest first; on a tie, this order. */
+export const POSTS: Post[] = [caringForParentsAtHome, powerOfAttorney, twentyFourHourCare, caregiverBurnout, getPaidCaringForParent, manageMultipleMedications, dementiaDistraction, costOfInHomeCare, thingsNotToSay].sort(
+  (a, b) => Number(!!b.pillar) - Number(!!a.pillar) || b.publishedAt.localeCompare(a.publishedAt),
 );
+
+/** The hub guide every other post links back to. */
+export const PILLAR = POSTS.find((p) => p.pillar) ?? null;
 
 export const postPath = (slug: string) => `${BLOG_PATH}/${slug}`;
 

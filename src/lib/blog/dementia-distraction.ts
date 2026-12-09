@@ -10,6 +10,13 @@ export const dementiaDistraction: Post = {
   category: "Dementia care",
   tags: ["Dementia", "Redirection", "Sundowning"],
   publishedAt: "2026-10-12",
+  cover: {
+    file: "dementia-distraction-techniques.webp",
+    width: 2000,
+    height: 1125,
+    alt: "Adult daughter and her elderly mother looking through a photo album together, a gentle distraction technique for dementia caregivers",
+    title: "Distraction techniques for dementia caregivers",
+  },
   sources: [
     "Caregiver's Guide to Understanding Dementia Behaviors, Family Caregiver Alliance",
     "Alzheimer's Caregiving Tips: Sundowning, National Institute on Aging",
@@ -143,7 +150,7 @@ export const dementiaDistraction: Post = {
       title: "Keep it all in one place.",
       text: [
         "The Medical Binder for an Elderly Parent has room for appointment notes, a weekly Sunday check-in and a “Who does what” page, so whoever is on duty knows what works and who to call.",
-        "And check in on you. Dementia caregiving is some of the hardest caregiving there is. Take our free two-minute [Caregiver Burnout Quiz](/pages/caregiver-burnout-quiz).",
+        "And check in on you. [Dementia caregiving is some of the hardest caregiving there is](/blogs/guides/caregiver-burnout). Take our free two-minute [Caregiver Burnout Quiz](/pages/caregiver-burnout-quiz).",
       ],
       button: { label: "See the Medical Binder", href: "/products/medical-binder" },
     },

@@ -400,7 +400,7 @@ export const PRODUCT_COPY: Record<string, ProductCopy> = {
         { name: "Medication List", text: "Copied straight from the labels, with space for pharmacist reviews." },
         { name: "Conditions, Allergies & Devices", text: "The details behind the summary page." },
         { name: "Insurance", text: "Plans, phone numbers and boxes to tape copies of the cards." },
-        { name: "Legal Documents Locator", text: "Where the advance directive, POLST/DNR and powers of attorney are kept, and who has copies." },
+        { name: "Legal Documents Locator", text: "Where the advance directive, POLST/DNR and [powers of attorney](/blogs/guides/power-of-attorney-for-elderly-parent) are kept, and who has copies." },
         { name: "Hospital & Care Preferences", text: "Preferred hospital, language, faith, and what calms them." },
         { name: "The House & Pets", text: "Keys, pets and shut-offs. It records where codes are kept, never the codes." },
         { name: "Grab-and-Go Checklist", text: "For whoever gets there first." },

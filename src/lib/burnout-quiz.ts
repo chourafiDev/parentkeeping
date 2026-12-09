@@ -106,6 +106,7 @@ export const QUIZ_ARTICLE: CopySection[] = [
     paragraphs: [
       "Caregiver burnout is the physical and emotional exhaustion that can build when you care for someone for a long time with too little rest or help. It often creeps in slowly, so the people living it are the last to notice.",
     ],
+    link: { label: "Read the full guide to caregiver burnout: signs, symptoms and how to recover.", href: "/blogs/guides/caregiver-burnout" },
   },
   {
     title: "Common signs of caregiver burnout",

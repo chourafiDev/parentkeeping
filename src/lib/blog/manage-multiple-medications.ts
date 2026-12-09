@@ -11,6 +11,13 @@ export const manageMultipleMedications: Post = {
   category: "Medications",
   tags: ["Medication management", "Prescriptions", "Medication tracking"],
   publishedAt: "2026-10-12",
+  cover: {
+    file: "manage-multiple-medications-elderly-parent.webp",
+    width: 2000,
+    height: 1125,
+    alt: "Adult daughter filling a weekly pill organizer from prescription bottles at the kitchen table, managing multiple medications for an elderly parent",
+    title: "How to manage multiple medications for an elderly parent",
+  },
   sources: [
     "Polypharmacy among adults aged 65 years and older in the United States: 1988–2010",
     "Medication Therapy Management in Medicare Part D, NCOA",

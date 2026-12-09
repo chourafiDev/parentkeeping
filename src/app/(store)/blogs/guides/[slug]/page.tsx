@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 import { DEFAULT_SHARE_IMAGE } from "@/lib/share-image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { BLOG, BLOG_PATH, formatPostDate, getPost, type Post, POSTS, postPath } from "@/lib/blog";
+import { BLOG, BLOG_PATH, formatPostDate, getPost, PILLAR, type Post, POSTS, postPath } from "@/lib/blog";
 import { siteUrl } from "@/lib/site-url";
 import { PostBody } from "../../../_components/blog/post-body";
 import { PostCard } from "../../../_components/blog/post-card";
@@ -55,7 +55,7 @@ const words = (post: Post) =>
 				? b.items.flatMap((i) => [i.q, i.a])
 				: "text" in b
 					? [b.text ?? []].flat()
-					: "items" in b
+					: b.type === "ul" || b.type === "ol"
 						? b.items
 						: "rows" in b
 							? b.rows.flat()
@@ -125,7 +125,7 @@ export default async function GuidePage({ params }: PageProps<"/blogs/guides/[sl
 					<span className="mx-2">·</span>
 					<span className="text-foreground">{post.title}</span>
 				</nav>
-				<PostCover post={post} priority sizes="(min-width: 1440px) 1350px, 100vw" className="aspect-[16/9] w-full md:aspect-[27/10]" />
+				<PostCover post={post} priority sizes="(min-width: 1440px) 1350px, 100vw" className="aspect-[16/9] w-full md:aspect-[2/1]" />
 			</div>
 
 			<article className="mx-auto w-full max-w-[860px] px-4 pt-8 pb-12 sm:px-6 md:pb-[70px]">
@@ -140,6 +140,16 @@ export default async function GuidePage({ params }: PageProps<"/blogs/guides/[sl
 						{minutes} min read
 					</p>
 				</header>
+
+				{PILLAR && PILLAR.slug !== post.slug && (
+					<p className="text-body mb-8 text-center text-[15px]">
+						Part of our{" "}
+						<Link href={postPath(PILLAR.slug)} className="text-foreground hover:text-primary font-medium underline underline-offset-4">
+							complete guide to caring for elderly parents at home
+						</Link>
+						.
+					</p>
+				)}
 
 				<PostBody blocks={post.body} />
 

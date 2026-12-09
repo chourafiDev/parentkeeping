@@ -14,6 +14,8 @@ export type Block =
   | { type: "signup"; magnet: "medication-list" | "checklists"; title?: string; text?: string[] }
   /** Questions and answers; also the page's FAQPage structured data. */
   | { type: "faq"; items: { q: string; a: string }[] }
+  /** "In this guide" jump links; each item's `to` is an h2's exact text. */
+  | { type: "toc"; items: { label: string; to: string }[] }
   /** Small print (the general-information line). */
   | { type: "small"; text: string };
 
@@ -24,6 +26,8 @@ export type Post = {
   /** Card label (Glozin's category pill). */
   category: string;
   tags: string[];
+  /** The hub guide: listed first, and every other post links to it. */
+  pillar?: boolean;
   /** "YYYY-MM-DD" */
   publishedAt: string;
   updatedAt?: string;

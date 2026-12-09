@@ -4,7 +4,14 @@ import { Fragment } from "react";
 const TOKENS = /(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g;
 
 /** Blog inline text: **bold** and [label](/path) links, nothing else. */
-export function Inline({ text }: { text: string }) {
+export function Inline({
+	text,
+	linkClassName = "text-foreground hover:text-primary font-medium underline underline-offset-4",
+}: {
+	text: string;
+	/** Link style; dark sections pass their own. */
+	linkClassName?: string;
+}) {
 	return (
 		<>
 			{text.split(TOKENS).map((part, i) => {
@@ -22,7 +29,7 @@ export function Inline({ text }: { text: string }) {
 						<Link
 							key={i}
 							href={link[2]}
-							className="text-foreground hover:text-primary font-medium underline underline-offset-4"
+							className={linkClassName}
 							{...(external && { target: "_blank", rel: "noopener noreferrer" })}
 						>
 							{link[1]}

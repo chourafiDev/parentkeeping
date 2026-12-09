@@ -12,6 +12,13 @@ export const costOfInHomeCare: Post = {
   category: "Costs",
   tags: ["In-home care", "Medicare", "Splitting costs"],
   publishedAt: "2026-10-12",
+  cover: {
+    file: "cost-of-in-home-care-elderly-parent.webp",
+    width: 2000,
+    height: 1125,
+    alt: "Adult daughter reviewing in-home care bills with a calculator and notebook at the kitchen table, working out the cost of care for her elderly parent",
+    title: "The cost of in-home care for elderly parents",
+  },
   sources: [
     "CareScout Releases 2025 Cost of Care Survey Results, Business Wire, March 2026",
     "CareScout 2025 median cost data tables (PDF)",
@@ -45,6 +52,7 @@ export const costOfInHomeCare: Post = {
       ],
       note: "Monthly figures are the yearly cost divided by 12. Round-the-clock care billed by the hour is rare; agencies often quote a lower daily rate for live-in care, where the caregiver sleeps at the home. Ask for both.",
     },
+    { type: "p", text: "How to set up round-the-clock care: see [24-hour home care for an elderly parent](/blogs/guides/24-hour-care-at-home)." },
     { type: "h3", text: "Skilled care at home costs more" },
     {
       type: "p",

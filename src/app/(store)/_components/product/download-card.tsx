@@ -4,6 +4,7 @@ import { formatStorePrice } from "@/lib/money";
 import { ONE_PRICE_BADGE } from "@/lib/offer";
 import type { ProductCopy } from "@/lib/product-copy";
 import { formatStoreDay } from "@/lib/store-time";
+import { Inline } from "../blog/inline";
 import { container, eyebrow, section, sectionTitle } from "../ui";
 
 type Asset = { id: string; kind: string; label: string; fileName: string | null; sizeBytes: number | null; availableAt: Date | null };
@@ -41,7 +42,9 @@ export function ProductDownloadCard({
 								<p className="text-white flex flex-wrap items-center gap-2 text-[15px] font-semibold">
 									{item.name}
 								</p>
-								<p className="text-white/50 text-[14px] leading-relaxed">{item.text}</p>
+								<p className="text-white/50 text-[14px] leading-relaxed">
+									<Inline text={item.text} linkClassName="text-white/80 hover:text-white underline underline-offset-4" />
+								</p>
 								{item.meta && <p className="text-white/70 text-[13px] font-medium">{item.meta}</p>}
 							</div>
 						</li>

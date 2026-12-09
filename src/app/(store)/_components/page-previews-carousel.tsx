@@ -10,6 +10,7 @@ import {
 	CarouselPrevious,
 } from "@/components/ui/carousel";
 import type { PreviewGroup } from "@/lib/page-previews";
+import { Inline } from "./blog/inline";
 import { cn } from "@/lib/utils";
 import { DocMockup } from "./home/doc-mockup";
 
@@ -85,7 +86,9 @@ export function PagePreviewsCarousel({ groups }: { groups: Group[] }) {
 								<p className="text-foreground text-[16px] leading-snug font-semibold">
 									{page.name}
 								</p>
-								<p className="text-body text-[14px] leading-[1.6]">{page.text}</p>
+								<p className="text-body text-[14px] leading-[1.6]">
+									<Inline text={page.text} />
+								</p>
 							</div>
 						</CarouselItem>
 					))}

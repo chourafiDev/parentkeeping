@@ -141,6 +141,21 @@ export function PostBody({ blocks }: { blocks: Block[] }) {
 								))}
 							</div>
 						);
+					case "toc":
+						return (
+							<nav key={i} aria-label="In this guide" className="grid gap-3 rounded-[10px] border px-6 py-5">
+								<p className="text-foreground text-[15px] font-semibold">In this guide</p>
+								<ol className="grid gap-1.5 sm:grid-cols-2 sm:gap-x-8">
+									{b.items.map((item) => (
+										<li key={item.to}>
+											<a href={`#${headingId(item.to)}`} className="text-body hover:text-primary text-[15px] underline-offset-4 hover:underline">
+												{item.label}
+											</a>
+										</li>
+									))}
+								</ol>
+							</nav>
+						);
 					case "small":
 						return (
 							<p key={i} className="text-body text-[13px] leading-relaxed">

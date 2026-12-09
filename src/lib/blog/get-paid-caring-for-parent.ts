@@ -15,10 +15,10 @@ export const getPaidCaringForParent: Post = {
   tags: ["Getting paid", "Medicaid", "Caregiver agreement"],
   publishedAt: "2026-11-02",
   cover: {
-    file: "how-to-get-paid-for-caring-for-elderly-parent.webp",
-    width: 1344,
-    height: 752,
-    alt: "Daughter reviewing a caregiver agreement and care costs with her elderly mother at the kitchen table, planning how to get paid for caring for an elderly parent",
+    file: "get-paid-caring-for-elderly-parent.webp",
+    width: 2000,
+    height: 1125,
+    alt: "Adult daughter writing in a care binder beside her elderly mother at the kitchen table, with a calculator, planning how to get paid for caring for an elderly parent",
     title: "How to get paid for caring for an elderly parent",
   },
   sources: [
@@ -157,12 +157,16 @@ export const getPaidCaringForParent: Post = {
       items: [
         "**Sign it before any care is paid for.** Paying for care you already gave usually doesn't count.",
         "**List the specific services and hours,** and the pay.",
-        "**Keep the rate reasonable,** at or below what a professional caregiver earns locally. (The 2025 national median for a home care worker was $35 an hour, according to CareScout. See our [guide to the cost of in-home care](/blogs/guides/cost-of-in-home-care).)",
+        "**Keep the rate reasonable,** at or below [what a professional caregiver earns](/blogs/guides/24-hour-care-at-home#what-24-hour-home-care-costs) locally. (The 2025 national median for a home care worker was $35 an hour, according to CareScout. See our [guide to the cost of in-home care](/blogs/guides/cost-of-in-home-care).)",
         "**Get paid as you go,** not in one lump sum up front.",
         "**Keep a log** of the hours and tasks.",
         "**Get a letter from the doctor** confirming that your parent needs the help.",
         "**Have an elder-law attorney review it,** because state rules differ.",
       ],
+    },
+    {
+      type: "p",
+      text: "If you hold power of attorney, paying yourself has extra rules; see [power of attorney for an elderly parent](/blogs/guides/power-of-attorney-for-elderly-parent).",
     },
     {
       type: "p",
@@ -230,7 +234,7 @@ export const getPaidCaringForParent: Post = {
       items: [
         "**Tell your siblings before you're paid, not after.** Payments from your parent's savings may reduce what everyone inherits. They deserve to hear that from you.",
         "**Count time as well as money.** If you give 20 hours a week and your brother sends $300 a month, both are contributions. Write both down where everyone can see them.",
-        "**Put it in a written agreement,** even if no one is paid yet. Writing down who does what, how many hours and at what rate turns a vague resentment into something you can all look at and change.",
+        "**Put it in a written agreement,** even if no one is paid yet. Writing down who does what, how many hours and at what rate turns a [vague resentment](/blogs/guides/caregiver-burnout#why-caregiver-burnout-happens) into something you can all look at and change.",
         "**Use the attorney meeting.** If your parent is paying you, siblings can join the conversation with the elder-law attorney, which keeps the arrangement transparent.",
       ],
     },
