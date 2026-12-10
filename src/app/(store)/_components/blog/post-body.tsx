@@ -79,7 +79,7 @@ export function PostBody({ blocks }: { blocks: Block[] }) {
 												<tr key={row[0]} className="border-t">
 													{row.map((cell, c) => (
 														<td key={c} className={c === 0 ? "text-foreground px-4 py-3" : "text-body px-4 py-3 tabular-nums"}>
-															{cell}
+															<Inline text={cell} />
 														</td>
 													))}
 												</tr>

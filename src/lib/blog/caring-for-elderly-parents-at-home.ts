@@ -67,7 +67,7 @@ export const caringForParentsAtHome: Post = {
     },
     {
       type: "p",
-      text: "Most parents need help with IADLs first. Help with ADLs usually means more hands-on care. Spend a few days noticing what's getting harder, and ask your parent's doctor for an assessment. If you're not sure where to start, our free [Caregiver Checklists](/pages/caregiver-checklists) include a daily checklist and 30 questions to ask your parent.",
+      text: "Most parents need help with IADLs first. Help with ADLs usually means more hands-on care. Spend a few days [noticing what's getting harder](/blogs/guides/signs-elderly-parent-needs-help), and ask your parent's doctor for an assessment. If you're not sure where to start, our free [Caregiver Checklists](/pages/caregiver-checklists) include a daily checklist and 30 questions to ask your parent.",
     },
     { type: "signup", magnet: "checklists" },
 
