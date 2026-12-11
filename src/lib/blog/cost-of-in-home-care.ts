@@ -108,7 +108,7 @@ export const costOfInHomeCare: Post = {
     },
     {
       type: "p",
-      text: "In other words, the help most families are looking for, someone to be with Mom and help her through the day, is usually not covered by Original Medicare. If your parent has a Medicare Advantage plan, call and ask whether it includes any extra in-home support benefits; some plans offer limited hours.",
+      text: "In other words, the help most families are looking for, someone to be with Mom and help her through the day, is usually not covered by Original Medicare. If your parent has a Medicare Advantage plan, call and ask whether it includes any extra in-home support benefits; some plans offer limited hours. If you need a short break, read [does Medicare pay for respite care](/blogs/guides/respite-care#who-pays-for-respite-care).",
     },
     { type: "h2", text: "Who pays for in-home care?" },
     {

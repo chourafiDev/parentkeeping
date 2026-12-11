@@ -155,7 +155,7 @@ export const caregiverBurnout: Post = {
     { type: "h3", text: "5. Book real time off" },
     {
       type: "p",
-      text: "Respite care means someone else takes over for a few hours, a day or a week. Your local Area Agency on Aging knows what's available and how to pay for it; find it through the Eldercare Locator at 1-800-677-1116. The ARCH National Respite Locator lists respite programs by state. If your parent is a veteran, the VA offers eligible veterans up to 30 days of respite care a year (ARCH). If your parent has dementia and Original Medicare, ask their doctor about the GUIDE program, which can cover up to $2,500 a year of respite (CMS).",
+      text: "[Respite care](/blogs/guides/respite-care) means someone else takes over for a few hours, a day or a week. Your local Area Agency on Aging knows what's available and how to pay for it; find it through the Eldercare Locator at 1-800-677-1116. The ARCH National Respite Locator lists respite programs by state. If your parent is a veteran, the VA offers eligible veterans up to 30 days of respite care a year (ARCH). If your parent has dementia and Original Medicare, ask their doctor about the GUIDE program, which can cover up to $2,500 a year of respite (CMS).",
     },
     { type: "h3", text: "6. Protect three basics" },
     {

@@ -80,7 +80,7 @@ export const getPaidCaringForParent: Post = {
     { type: "h2", text: "1. Medicaid self-directed care" },
     {
       type: "p",
-      text: "This is the biggest source of pay for family caregivers. Every state's Medicaid program has home and community-based services (often called HCBS or “waiver” programs) that pay for help at home instead of a nursing home. Under the **self-directed** or **consumer-directed** option, your parent chooses their own caregiver, and that caregiver can be you.",
+      text: "This is the biggest source of pay for family caregivers. Every state's Medicaid program has home and community-based services (often called HCBS or “waiver” programs) that pay for help at home instead of a nursing home. Under the **self-directed** or **consumer-directed** option, your parent chooses their own caregiver, and that caregiver can be you. Many of the same waivers also fund [respite care](/blogs/guides/respite-care).",
     },
     {
       type: "p",

@@ -68,7 +68,7 @@ export const twentyFourHourCare: Post = {
       rows: [
         ["Shift care", "Two or three caregivers each work an 8- to 12-hour shift; someone is always awake", "Parents who need help during the night", "The most expensive option"],
         ["Live-in care", "One caregiver lives in the home, with a private room, sleep time and breaks", "Parents who mostly sleep through the night", "Not true “awake” care; needs a spare bedroom"],
-        ["Family plus paid care", "Family covers some shifts (often evenings or weekends); paid caregivers cover the rest", "Families who live nearby and can share the schedule", "Burnout if the family share is too big"],
+        ["Family plus paid care", "Family covers some shifts (often evenings or weekends); paid caregivers cover the rest", "Families who live nearby and can share the schedule", "Burnout if the family share is too big. Plan regular breaks with [in-home respite care](/blogs/guides/respite-care)."],
         ["Overnight-only care", "A caregiver covers the night; family or day services cover the day", "Parents whose biggest risk is at night", "Days still need a plan"],
       ],
     },

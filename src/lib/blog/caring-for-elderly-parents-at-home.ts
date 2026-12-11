@@ -178,7 +178,7 @@ export const caringForParentsAtHome: Post = {
     { type: "h2", text: "9. Look after yourself too" },
     {
       type: "p",
-      text: "Caring for a parent at home is a marathon, and the person doing the caring needs care too. Watch for tiredness that sleep doesn't fix, snapping at people you love, and pulling away from friends. These are early signs of [caregiver burnout](/blogs/guides/caregiver-burnout). Our free 2-minute [Caregiver Burnout Quiz](/pages/caregiver-burnout-quiz) helps you check where you are.",
+      text: "Caring for a parent at home is a marathon, and the person doing the caring needs care too. Watch for tiredness that sleep doesn't fix, snapping at people you love, and pulling away from friends. These are early signs of [caregiver burnout](/blogs/guides/caregiver-burnout). Our free 2-minute [Caregiver Burnout Quiz](/pages/caregiver-burnout-quiz) helps you check where you are. Even a few hours off a week helps. Here's how [respite care for family caregivers](/blogs/guides/respite-care) works and who pays for it.",
     },
     { type: "p", text: "**If you're in crisis or thinking about harming yourself, call or text 988** (US) or call 911." },
 
