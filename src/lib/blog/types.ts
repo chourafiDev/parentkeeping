@@ -14,6 +14,8 @@ export type Block =
   | { type: "signup"; magnet: "medication-list" | "checklists"; title?: string; text?: string[] }
   /** Questions and answers; also the page's FAQPage structured data. */
   | { type: "faq"; items: { q: string; a: string }[] }
+  /** A chart or picture in public/images/blog, with an optional caption. */
+  | { type: "image"; file: string; width: number; height: number; alt: string; caption?: string }
   /** "In this guide" jump links; each item's `to` is an h2's exact text. */
   | { type: "toc"; items: { label: string; to: string }[] }
   /** Small print (the general-information line). */

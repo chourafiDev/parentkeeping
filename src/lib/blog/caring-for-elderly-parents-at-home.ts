@@ -166,7 +166,7 @@ export const caringForParentsAtHome: Post = {
     },
     {
       type: "p",
-      text: "Home care costs add up quickly. Our guide to the [cost of in-home care for elderly parents](/blogs/guides/cost-of-in-home-care) gives current national prices and explains what Medicare and Medicaid do and don't cover. Your local Area Agency on Aging can tell you what help is available near your parent; find it through the Eldercare Locator at 1-800-677-1116.",
+      text: "Home care costs add up quickly. Our guide to the [cost of in-home care for elderly parents](/blogs/guides/cost-of-in-home-care) gives current national prices and explains what Medicare and Medicaid do and don't cover. Your local Area Agency on Aging can tell you what help is available near your parent; find it through the Eldercare Locator at 1-800-677-1116. Weighing a move? Compare [in-home care vs assisted living](/blogs/guides/in-home-care-vs-assisted-living) on cost, safety and lifestyle.",
     },
 
     { type: "h2", text: "8. If your parent has dementia" },

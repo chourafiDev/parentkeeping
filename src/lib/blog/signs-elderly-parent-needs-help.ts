@@ -187,7 +187,7 @@ export const signsParentNeedsHelp: Post = {
         ["A few tasks are slipping", "Family check-ins, grocery delivery, automatic bill pay, [respite care](/blogs/guides/respite-care)"],
         ["Daily tasks are hard", "A home care aide a few hours a week"],
         ["Safety risk most of the day", "Full-time or [24-hour care at home](/blogs/guides/24-hour-care-at-home)"],
-        ["Needs care around the clock and home isn't safe", "Assisted living or memory care"],
+        ["Needs care around the clock and home isn't safe", "[Assisted living](/blogs/guides/in-home-care-vs-assisted-living) or memory care"],
       ],
     },
     {

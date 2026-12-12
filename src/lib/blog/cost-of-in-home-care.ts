@@ -53,6 +53,7 @@ export const costOfInHomeCare: Post = {
       note: "Monthly figures are the yearly cost divided by 12. Round-the-clock care billed by the hour is rare; agencies often quote a lower daily rate for live-in care, where the caregiver sleeps at the home. Ask for both.",
     },
     { type: "p", text: "How to set up round-the-clock care: see [24-hour home care for an elderly parent](/blogs/guides/24-hour-care-at-home)." },
+    { type: "p", text: "Past about 41 hours a week, [assisted living can cost less than in-home care](/blogs/guides/in-home-care-vs-assisted-living)." },
     { type: "h3", text: "Skilled care at home costs more" },
     {
       type: "p",

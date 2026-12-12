@@ -58,7 +58,7 @@ export const respiteCare: Post = {
     },
     {
       type: "p",
-      text: "**Short-term stays.** Your parent stays a few days or weeks in an assisted living community or nursing home that offers respite stays. This is how caregivers manage a vacation, a surgery or a family emergency.",
+      text: "**Short-term stays.** Your parent stays a few days or weeks in an assisted living community or nursing home that offers respite stays. This is how caregivers manage a vacation, a surgery or a family emergency. A short stay is also a low-pressure way to try assisted living. See [in-home care vs assisted living](/blogs/guides/in-home-care-vs-assisted-living).",
     },
     {
       type: "p",

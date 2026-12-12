@@ -1,4 +1,5 @@
 import { ArrowRight } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import { type Block, headingId } from "@/lib/blog";
 import { CHECKLISTS, FREE_LIST } from "@/lib/lead-magnets";
@@ -88,6 +89,13 @@ export function PostBody({ blocks }: { blocks: Block[] }) {
 									</table>
 								</div>
 								{b.note && <figcaption className="text-body text-[13px] leading-relaxed">{b.note}</figcaption>}
+							</figure>
+						);
+					case "image":
+						return (
+							<figure key={i} className="my-4 grid gap-2">
+								<Image src={`/images/blog/${b.file}`} alt={b.alt} width={b.width} height={b.height} sizes="(min-width: 860px) 812px, 100vw" className="h-auto w-full rounded-[10px] border" />
+								{b.caption && <figcaption className="text-body text-[13px] leading-relaxed">{b.caption}</figcaption>}
 							</figure>
 						);
 					case "cta":

@@ -170,7 +170,7 @@ export const twentyFourHourCare: Post = {
     },
     {
       type: "p",
-      text: "There's no failure in choosing a move. It often lets you go back to being a son or daughter instead of a full-time scheduler.",
+      text: "There's no failure in choosing a move. It often lets you go back to being a son or daughter instead of a full-time scheduler. Compare [in-home care vs assisted living](/blogs/guides/in-home-care-vs-assisted-living) on cost and care before you decide.",
     },
 
     { type: "h2", text: "FAQ" },
