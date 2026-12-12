@@ -14,6 +14,13 @@ export const respiteCare: Post = {
   category: "Care options",
   tags: ["Respite care", "Medicare", "Care options"],
   publishedAt: "2026-12-11",
+  cover: {
+    file: "respite-care-for-family-caregivers.webp",
+    width: 2000,
+    height: 1125,
+    alt: "Adult daughter taking a quiet break with tea by the window while a respite caregiver sits with her elderly mother, respite care for family caregivers",
+    title: "Respite care for family caregivers",
+  },
   sources: [
     "CareScout Releases 2025 Cost of Care Survey Results, Genworth / CareScout, 2 March 2026",
     "Hospice care and respite care, Medicare.gov",

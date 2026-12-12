@@ -13,6 +13,13 @@ export const inHomeVsAssistedLiving: Post = {
   category: "Care options",
   tags: ["Assisted living", "In-home care", "Care options"],
   publishedAt: "2026-12-12",
+  cover: {
+    file: "in-home-care-vs-assisted-living.webp",
+    width: 2000,
+    height: 1125,
+    alt: "Adult daughter and her elderly mother comparing in-home care and assisted living brochures at the kitchen table",
+    title: "In-home care vs assisted living",
+  },
   sources: [
     "CareScout Releases 2025 Cost of Care Survey Results, Genworth / CareScout, 2 March 2026",
     "Long-term care coverage, Medicare.gov",
