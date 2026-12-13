@@ -178,7 +178,7 @@ export const inHomeVsAssistedLiving: Post = {
         "**Is your parent safe alone at night?** Wandering, falls or confusion at night point to a community or overnight care.",
         "**Is your parent lonely?** Real isolation is a health risk, and assisted living's social life is one of its biggest strengths.",
         "**What does your parent want?** A strong wish to stay home matters. People who choose their own care usually do better in it.",
-        "**Can the house work?** Stairs, a bathroom upstairs and a long drive to the doctor can make home care harder and more expensive.",
+        "**Can the house work?** Stairs, a bathroom upstairs and a long drive to the doctor can make home care harder and more expensive. Our [home safety checklist](/blogs/guides/home-safety-checklist-for-seniors) shows what to fix.",
         "**How much can the family realistically do?** Count real hours, not good intentions. Plan regular breaks with [respite care](/blogs/guides/respite-care) either way.",
       ],
     },

@@ -145,6 +145,7 @@ export const dementiaDistraction: Post = {
       type: "p",
       text: "That log is gold for the doctor, and for anyone else who takes a turn. When your sister covers Saturday, she can read “music works, the photo album works, don't mention the car” instead of learning it the hard way.",
     },
+    { type: "p", text: "Safety matters as much as calm. Wandering, the stove and unlocked medicines need a plan too: see the [dementia home safety](/blogs/guides/home-safety-checklist-for-seniors#extra-steps-for-a-parent-with-dementia) steps in our home safety checklist." },
     {
       type: "cta",
       title: "Keep it all in one place.",

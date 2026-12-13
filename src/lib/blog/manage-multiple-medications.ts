@@ -112,7 +112,7 @@ export const manageMultipleMedications: Post = {
     { type: "h2", text: "When to call the doctor or pharmacist" },
     {
       type: "p",
-      text: "Call promptly if you notice new confusion, dizziness, falls, unusual sleepiness, or a change in eating or mood, especially after a medication change. Don't stop or change a medication on your own. Write down what you saw and when, and bring the list.",
+      text: "Call promptly if you notice new confusion, dizziness, falls, unusual sleepiness, or a change in eating or mood, especially after a medication change. Don't stop or change a medication on your own. Write down what you saw and when, and bring the list. See our [home safety checklist for seniors](/blogs/guides/home-safety-checklist-for-seniors) to cut fall risk at home.",
     },
     { type: "p", text: "In an emergency, call 911." },
     { type: "h2", text: "Apps or paper?" },

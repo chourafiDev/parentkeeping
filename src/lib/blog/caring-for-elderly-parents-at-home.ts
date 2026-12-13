@@ -100,7 +100,7 @@ export const caringForParentsAtHome: Post = {
       type: "p",
       text: "Falls are the leading cause of injury for adults 65 and older, and about 1 in 4 report falling each year (CDC). Less than half tell their doctor, and falling once doubles the chance of falling again (CDC).",
     },
-    { type: "p", text: "A weekend of changes goes a long way:" },
+    { type: "p", text: "A weekend of changes goes a long way. Walk through every room with our [home safety checklist for seniors](/blogs/guides/home-safety-checklist-for-seniors), starting with:" },
     {
       type: "ul",
       items: [

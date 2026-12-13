@@ -92,7 +92,7 @@ export const signsParentNeedsHelp: Post = {
     { type: "p", text: "**What it can mean:** weak legs, balance or vision problems, medication side effects, or hazards at home." },
     {
       type: "p",
-      text: "**What to do:** clear rugs and clutter from walkways, add night lights and grab bars, and ask their doctor about a fall risk check.",
+      text: "**What to do:** walk through the house with our [home safety checklist](/blogs/guides/home-safety-checklist-for-seniors) to clear rugs and clutter, add night lights and grab bars, and ask their doctor about a fall risk check.",
     },
 
     { type: "h2", text: "5. Changes in hygiene and clothing" },
