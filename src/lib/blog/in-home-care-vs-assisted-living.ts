@@ -190,7 +190,7 @@ export const inHomeVsAssistedLiving: Post = {
     { type: "h2", text: "Talking to your parent about it" },
     {
       type: "p",
-      text: "Offer choices, not a verdict. Visit a community together for lunch, or try a few weeks of home care before anyone decides anything. Our list of [8 things not to say to aging parents](/blogs/guides/things-not-to-say-to-aging-parents) helps keep the talk calm.",
+      text: "Offer choices, not a verdict. Visit a community together for lunch, or try a few weeks of home care before anyone decides anything. Our list of [8 things not to say to aging parents](/blogs/guides/things-not-to-say-to-aging-parents) helps keep the talk calm, and our guide covers what to do [if your parent refuses to move](/blogs/guides/elderly-parent-refuses-help#when-they-refuse-to-move-to-assisted-living).",
     },
 
     { type: "h2", text: "FAQ" },

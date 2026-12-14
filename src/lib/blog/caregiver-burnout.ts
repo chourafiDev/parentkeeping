@@ -124,7 +124,7 @@ export const caregiverBurnout: Post = {
         "**Carrying it all in your head.** Every pill, appointment, refill date and form. This invisible work never switches off, even when you're not “on duty”.",
         "**No clear end.** One-third of caregivers have been caring for five years or more (AARP 2025).",
         "**Money worries.** Nearly half of caregivers have had at least one major financial impact, and they spend about $7,200 a year of their own money on care on average (AARP 2025).",
-        "**Role reversal and grief.** Caring for the parent who used to care for you is hard in ways no checklist captures.",
+        "**Role reversal and grief.** Caring for the parent who used to care for you is hard in ways no checklist captures, and harder still with [a parent who refuses help](/blogs/guides/elderly-parent-refuses-help).",
         "**Squeezed from both sides.** 29% of caregivers are also raising children (AARP 2025).",
       ],
     },

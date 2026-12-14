@@ -228,7 +228,7 @@ export const signsParentNeedsHelp: Post = {
         },
         {
           q: "What if my parent refuses help?",
-          a: "Start with the smallest change they'll accept, like a cleaner or grocery delivery, and build from there. Involve their doctor, whose advice they may take more easily than yours.",
+          a: "Start with the smallest change they'll accept, like a cleaner or grocery delivery, and build from there. Involve their doctor, whose advice they may take more easily than yours. See our full guide: [when an elderly parent refuses help](/blogs/guides/elderly-parent-refuses-help).",
         },
         {
           q: "What should I do first?",

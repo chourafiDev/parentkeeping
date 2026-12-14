@@ -98,6 +98,7 @@ export const thingsNotToSay: Post = {
         "**Expect more than one conversation.** “Not yet” is normal. Come back to it in a few weeks.",
       ],
     },
+    { type: "p", text: "If your parent still says no, here's what to do when an [elderly parent refuses help](/blogs/guides/elderly-parent-refuses-help)." },
     { type: "h2", text: "How to talk to aging parents about their future" },
     {
       type: "p",

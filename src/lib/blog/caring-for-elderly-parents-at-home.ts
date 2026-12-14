@@ -74,7 +74,7 @@ export const caringForParentsAtHome: Post = {
     { type: "h2", text: "2. Talk with your parent, not about them" },
     {
       type: "p",
-      text: "The best home care plan is one your parent helped choose. Start with what they want to keep doing, ask what's getting harder, and offer choices rather than ultimatums. Expect more than one conversation.",
+      text: "The best home care plan is one your parent helped choose. Start with what they want to keep doing, ask what's getting harder, and offer choices rather than ultimatums. Expect more than one conversation, and if the answer keeps being no, see what to do when an [elderly parent refuses help](/blogs/guides/elderly-parent-refuses-help).",
     },
     {
       type: "p",
