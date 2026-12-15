@@ -348,7 +348,7 @@ export const ABOUT_SECTIONS: CopySection[] = [
   {
     title: "Who writes our guides",
     paragraphs: [
-      "Our [caregiving guides](/blogs/guides) are written by Abdelmonaime Chourafi, founder of Parentkeeping. Each one is checked against the official sources listed with it, such as the CDC, Medicare.gov and the Administration for Community Living, and updated when costs or program rules change. If you spot something out of date, tell us on the [Contact page](/pages/contact).",
+      "Our [caregiving guides](/blogs/guides) are written by Abdelmonaime Chourafi LLC, the company behind Parentkeeping. Each one is checked against the official sources listed with it, such as the CDC, Medicare.gov and the Administration for Community Living, and updated when costs or program rules change. If you spot something out of date, tell us on the [Contact page](/pages/contact).",
     ],
   },
   {

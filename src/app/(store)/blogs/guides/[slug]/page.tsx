@@ -84,7 +84,7 @@ export default async function GuidePage({ params }: PageProps<"/blogs/guides/[sl
 			datePublished: post.publishedAt,
 			dateModified: post.updatedAt ?? post.publishedAt,
 			mainEntityOfPage: url,
-			author: { "@type": "Person", name: AUTHOR.name, jobTitle: AUTHOR.role, url: `${siteUrl()}${AUTHOR.url}`, worksFor: { "@type": "Organization", name: "Parentkeeping", url: siteUrl() } },
+			author: { "@type": "Organization", name: AUTHOR.name, url: `${siteUrl()}${AUTHOR.url}`, brand: { "@type": "Brand", name: "Parentkeeping" } },
 			publisher: { "@type": "Organization", name: "Parentkeeping", url: siteUrl() },
 		},
 		{
@@ -134,10 +134,7 @@ export default async function GuidePage({ params }: PageProps<"/blogs/guides/[sl
 					<span className="text-foreground rounded-full border px-5 py-1.5 text-[14px]">{post.category}</span>
 					<h1 className="text-foreground text-[30px] leading-[1.15] font-semibold tracking-[-0.034em] md:text-[42px]">{post.title}</h1>
 					<p className="text-body text-[14px]">
-						Post by{" "}
-						<Link href={AUTHOR.url} rel="author" className="text-primary font-medium hover:underline">
-							{AUTHOR.name}
-						</Link>
+						Post by <span className="text-primary font-medium">Parentkeeping</span>
 						<span className="mx-2">·</span>
 						<time dateTime={post.publishedAt}>{formatPostDate(post.publishedAt)}</time>
 						<span className="mx-2">·</span>
