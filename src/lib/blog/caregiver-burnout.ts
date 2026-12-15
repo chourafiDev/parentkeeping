@@ -170,7 +170,7 @@ export const caregiverBurnout: Post = {
     { type: "h3", text: "8. Find your people" },
     {
       type: "p",
-      text: "A caregiver support group (in person or online) puts you with people who get it without explanation. A counselor can help with guilt, grief and resentment. If your parent has dementia, the Alzheimer's Association's free 24/7 Helpline is at 800-272-3900.",
+      text: "A caregiver support group (in person or online) puts you with people who get it without explanation. A counselor can help with guilt, grief and resentment. If your parent has dementia, the Alzheimer's Association's free 24/7 Helpline is at 800-272-3900, and our [dementia caregiver tips](/blogs/guides/dementia-caregiver-tips) can make the days easier.",
     },
     { type: "h3", text: "9. Lower the bar on purpose" },
     {

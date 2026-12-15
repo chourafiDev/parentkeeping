@@ -31,6 +31,7 @@ export const dementiaDistraction: Post = {
       type: "p",
       text: "You can't argue her out of it. Her brain can't hold onto the facts you're offering. What you can do is change where her attention goes. That's distraction, or redirection, and it's one of the most useful skills a dementia caregiver can learn.",
     },
+    { type: "p", text: "For the bigger picture, see our [10 tips for dementia caregivers](/blogs/guides/dementia-caregiver-tips), with a sample daily routine." },
     { type: "h2", text: "Why distraction works when reasoning doesn't" },
     {
       type: "p",

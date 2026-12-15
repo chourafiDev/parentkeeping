@@ -124,7 +124,7 @@ export const homeSafetyChecklist: Post = {
         "Clear labels or pictures on cupboards and doors",
       ],
     },
-    { type: "p", text: "For calm ways to handle hard moments, see our guide to [dementia distraction techniques](/blogs/guides/dementia-distraction-techniques)." },
+    { type: "p", text: "For calm ways to handle hard moments, see our guide to [dementia distraction techniques](/blogs/guides/dementia-distraction-techniques), and our [tips for dementia caregivers](/blogs/guides/dementia-caregiver-tips) for the day-to-day." },
     { type: "h2", text: "Fix it in order: free, low-cost, then bigger projects" },
     {
       type: "table",

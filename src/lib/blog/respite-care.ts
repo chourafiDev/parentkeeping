@@ -133,7 +133,7 @@ export const respiteCare: Post = {
         "**Call your Area Agency on Aging.** Use the Eldercare Locator (800-677-1116). They know local respite programs, adult day centers and funding.",
         "**Search the ARCH National Respite Locator.** ARCH is a national respite network funded by the federal Administration for Community Living.",
         "**Ask your parent's doctor or hospital social worker.** They often know which agencies are reliable.",
-        "**Check condition-specific groups.** If your parent has dementia, local Alzheimer's organizations often run respite programs.",
+        "**Check condition-specific groups.** If your parent has dementia, local Alzheimer's organizations often run respite programs and [dementia caregiver support](/blogs/guides/dementia-caregiver-tips).",
         "**Ask your own circle.** A sibling taking one Saturday a month is respite too. Put it on the calendar.",
       ],
     },
