@@ -3,7 +3,7 @@ import { Fragment } from "react";
 
 const TOKENS = /(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g;
 
-/** Blog inline text: **bold** and [label](/path) links, nothing else. */
+/** Blog inline text: **bold** and [label](/path) links, nothing else. A link may sit inside bold. */
 export function Inline({
 	text,
 	linkClassName = "text-foreground hover:text-primary font-medium underline underline-offset-4",
@@ -18,7 +18,7 @@ export function Inline({
 				if (part.startsWith("**") && part.endsWith("**")) {
 					return (
 						<strong key={i} className="text-foreground font-semibold">
-							{part.slice(2, -2)}
+							<Inline text={part.slice(2, -2)} linkClassName={linkClassName} />
 						</strong>
 					);
 				}

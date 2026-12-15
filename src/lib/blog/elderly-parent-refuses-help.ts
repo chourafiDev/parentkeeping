@@ -30,7 +30,7 @@ export const parentRefusesHelp: Post = {
       items: [
         "**Fear of losing independence.** Accepting help can feel like the first step toward losing their home, their car or their say.",
         "**Pride and privacy.** Your parent spent decades caring for you. Having you, or a stranger, help them bathe can feel humiliating.",
-        "**Worry about money.** Many parents assume help costs more than they can afford, or don't want to spend what they've saved for you.",
+        "**[Worry about money](/blogs/guides/how-to-pay-for-assisted-living).** Many parents assume help costs more than they can afford, or don't want to spend what they've saved for you.",
         "**Fear of being “put in a home.”** Some parents believe any help is the start of a move they don't want.",
         "**They don't see the problem.** Slow changes are hard to notice from the inside. Memory loss can also make it hard to recognize what's changed.",
         "**Grief and low mood.** After losing a spouse or friends, some parents stop caring about their own wellbeing.",

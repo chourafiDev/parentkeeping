@@ -118,7 +118,7 @@ export const costOfInHomeCare: Post = {
     },
     {
       type: "p",
-      text: "**2. Medicaid.** For parents with limited income and assets, every state's Medicaid program covers some home and community-based services. Many programs let the person direct their own care and hire a family member as the paid caregiver (AARP Foundation). Eligibility rules differ by state, many programs require a nursing-home level of care, and some have waitlists. Your local Area Agency on Aging can explain your state's options; find it through the Eldercare Locator at 1-800-677-1116.",
+      text: "**2. Medicaid.** For parents with limited income and assets, every state's Medicaid program covers some home and community-based services. Many programs let the person direct their own care and hire a family member as the paid caregiver (AARP Foundation). Eligibility rules differ by state, many programs require a nursing-home level of care, and some have waitlists. Your local Area Agency on Aging can explain your state's options; find it through the Eldercare Locator at 1-800-677-1116. Moving is different: see [does Medicaid pay for assisted living](/blogs/guides/how-to-pay-for-assisted-living#does-medicaid-pay-for-assisted-living).",
     },
     {
       type: "p",

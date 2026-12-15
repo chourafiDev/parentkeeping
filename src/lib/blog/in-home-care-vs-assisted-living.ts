@@ -120,6 +120,7 @@ export const inHomeVsAssistedLiving: Post = {
       type: "p",
       text: "**Veterans benefits** may help with either option if your parent served. Ask the VA about home care and benefits that help with long-term care costs.",
     },
+    { type: "p", text: "For every option in detail, see [how to pay for assisted living](/blogs/guides/how-to-pay-for-assisted-living)." },
 
     { type: "h2", text: "Pros and cons" },
     { type: "h3", text: "In-home care" },
