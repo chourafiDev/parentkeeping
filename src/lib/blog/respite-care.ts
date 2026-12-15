@@ -1,7 +1,7 @@
 import type { Post } from "./types";
 
 // Seasonal: searches peak in December and January.
-// Quotes CareScout 2025 medians, Medicare's hospice respite rules and the VA's 30 days.
+// Quotes CareScout 2025 medians, Medicare's hospice respite rules, the GUIDE dementia model and the VA's 30 days.
 // Recheck every December (next: December 2027).
 export const respiteCare: Post = {
   slug: "respite-care",
@@ -24,6 +24,7 @@ export const respiteCare: Post = {
   sources: [
     "CareScout Releases 2025 Cost of Care Survey Results, Genworth / CareScout, 2 March 2026",
     "Hospice care and respite care, Medicare.gov",
+    "GUIDE Model, CMS",
     "Hospice, CMS",
     "Respite Care, US Department of Veterans Affairs",
     "VA Caregiver Support Program benefits, US Department of Veterans Affairs",
@@ -69,7 +70,7 @@ export const respiteCare: Post = {
     },
     {
       type: "p",
-      text: "**Hospice respite.** If your parent is in hospice, the hospice team can arrange a short inpatient stay so you can rest. This is the one type Medicare covers ([see below](#who-pays-for-respite-care)).",
+      text: "**Hospice respite.** If your parent is in hospice, the hospice team can arrange a short inpatient stay so you can rest. Medicare covers it ([see below](#who-pays-for-respite-care)).",
     },
 
     { type: "h2", text: "How much does respite care cost?" },
@@ -94,11 +95,15 @@ export const respiteCare: Post = {
     { type: "h3", text: "Does Medicare pay for respite care?" },
     {
       type: "p",
-      text: "**Only in hospice.** Medicare covers short inpatient respite stays for people in hospice when the hospice team arranges it. A stay can last up to 5 consecutive days. Your parent may pay 5% of the Medicare-approved amount, and that copay can't exceed the inpatient deductible.",
+      text: "**In hospice.** Medicare covers short inpatient respite stays for people in hospice when the hospice team arranges it. A stay can last up to 5 consecutive days. Your parent may pay 5% of the Medicare-approved amount, and that copay can't exceed the inpatient deductible.",
     },
     {
       type: "p",
-      text: "Outside hospice, Original Medicare doesn't pay for respite care. If your parent has a Medicare Advantage plan, call the plan and ask whether it includes any in-home support or adult day benefits.",
+      text: "**For dementia, through GUIDE.** If your parent has dementia and Original Medicare, and doesn't live in a nursing home, ask their doctor about Medicare's GUIDE program. Through a participating GUIDE provider, it can cover up to $2,500 a year of respite care (CMS).",
+    },
+    {
+      type: "p",
+      text: "Outside hospice and GUIDE, Original Medicare doesn't pay for respite care. If your parent has a Medicare Advantage plan, call the plan and ask whether it includes any in-home support or adult day benefits.",
     },
     { type: "h3", text: "Medicaid" },
     {

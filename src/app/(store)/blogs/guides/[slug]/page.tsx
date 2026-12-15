@@ -6,6 +6,7 @@ import { DEFAULT_SHARE_IMAGE } from "@/lib/share-image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BLOG, BLOG_PATH, formatPostDate, getPost, PILLAR, type Post, POSTS, postPath } from "@/lib/blog";
+import { AUTHOR } from "@/lib/blog/author";
 import { siteUrl } from "@/lib/site-url";
 import { PostBody } from "../../../_components/blog/post-body";
 import { PostCard } from "../../../_components/blog/post-card";
@@ -83,7 +84,7 @@ export default async function GuidePage({ params }: PageProps<"/blogs/guides/[sl
 			datePublished: post.publishedAt,
 			dateModified: post.updatedAt ?? post.publishedAt,
 			mainEntityOfPage: url,
-			author: { "@type": "Organization", name: "Parentkeeping", url: siteUrl() },
+			author: { "@type": "Person", name: AUTHOR.name, jobTitle: AUTHOR.role, url: `${siteUrl()}${AUTHOR.url}`, worksFor: { "@type": "Organization", name: "Parentkeeping", url: siteUrl() } },
 			publisher: { "@type": "Organization", name: "Parentkeeping", url: siteUrl() },
 		},
 		{
@@ -133,7 +134,10 @@ export default async function GuidePage({ params }: PageProps<"/blogs/guides/[sl
 					<span className="text-foreground rounded-full border px-5 py-1.5 text-[14px]">{post.category}</span>
 					<h1 className="text-foreground text-[30px] leading-[1.15] font-semibold tracking-[-0.034em] md:text-[42px]">{post.title}</h1>
 					<p className="text-body text-[14px]">
-						Post by <span className="text-primary font-medium">Parentkeeping</span>
+						Post by{" "}
+						<Link href={AUTHOR.url} rel="author" className="text-primary font-medium hover:underline">
+							{AUTHOR.name}
+						</Link>
 						<span className="mx-2">·</span>
 						<time dateTime={post.publishedAt}>{formatPostDate(post.publishedAt)}</time>
 						<span className="mx-2">·</span>
@@ -163,6 +167,17 @@ export default async function GuidePage({ params }: PageProps<"/blogs/guides/[sl
 						</ul>
 					</div>
 				)}
+
+				<aside aria-label="About the author" className="mt-8 grid gap-1.5 rounded-[10px] bg-[#f5f5f5] p-5 sm:p-6">
+					<p className={`${eyebrow} text-body`}>About the author</p>
+					<p className="text-foreground text-[16px] font-semibold">
+						<Link href={AUTHOR.url} rel="author" className="hover:text-primary">
+							{AUTHOR.name}
+						</Link>
+						<span className="text-body text-[14px] font-normal">, {AUTHOR.role}</span>
+					</p>
+					<p className="text-body text-[14px] leading-relaxed">{AUTHOR.bio}</p>
+				</aside>
 
 				<div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t pt-6">
 					<div className="flex flex-wrap items-center gap-2">
