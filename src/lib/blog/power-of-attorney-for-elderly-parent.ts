@@ -108,7 +108,7 @@ export const powerOfAttorney: Post = {
         "Keep records and receipts of every payment you make for your parent.",
         "Act only within the powers the document gives you.",
         "Use your parent's money for your parent's needs, including their care. If a move is coming, see [how to pay for assisted living](/blogs/guides/how-to-pay-for-assisted-living).",
-        "Don't pay yourself or give gifts unless the document clearly allows it. If you're also caring for your parent and they want to pay you, put it in a separate written [caregiver agreement](/products/caregiver-agreement-template) reviewed by an attorney. Our guide to [getting paid for caring for an elderly parent](/blogs/guides/get-paid-caring-for-parent) explains why.",
+        "Don't pay yourself or give gifts unless the document clearly allows it. Gifts can also trigger a penalty under the [Medicaid look-back period](/blogs/guides/medicaid-spend-down-look-back). If you're also caring for your parent and they want to pay you, put it in a separate written [caregiver agreement](/products/caregiver-agreement-template) reviewed by an attorney. Our guide to [getting paid for caring for an elderly parent](/blogs/guides/get-paid-caring-for-parent) explains why.",
       ],
     },
 

@@ -146,7 +146,7 @@ export const getPaidCaringForParent: Post = {
     },
     {
       type: "p",
-      text: "**Why it has to be in writing.** If your parent later applies for Medicaid to pay for a nursing home, Medicaid reviews every transfer of money from the previous five years in most states. Payments to a family member without a written agreement are usually treated as gifts, which can delay your parent's eligibility.",
+      text: "**Why it has to be in writing.** If your parent later applies for Medicaid to pay for a nursing home, Medicaid reviews every transfer of money from the previous five years in most states. Payments to a family member without a written agreement are usually treated as gifts, which can delay your parent's eligibility. A written agreement also protects your parent during a [Medicaid spend down](/blogs/guides/medicaid-spend-down-look-back).",
     },
     {
       type: "p",

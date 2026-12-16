@@ -134,7 +134,7 @@ export const caringForParentsAtHome: Post = {
     },
     {
       type: "p",
-      text: "Rules differ by state, so an elder-law attorney is worth the fee. Keep copies in the binder and tell your siblings where the originals are.",
+      text: "Rules differ by state, so an elder-law attorney is worth the fee. If long-term care Medicaid may be needed, learn the [Medicaid spend down and look-back rules](/blogs/guides/medicaid-spend-down-look-back) before anyone moves money. Keep copies in the binder and tell your siblings where the originals are.",
     },
 
     { type: "h2", text: "6. Share the work fairly" },

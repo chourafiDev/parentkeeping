@@ -46,7 +46,7 @@ export const payForAssistedLiving: Post = {
         "**Not every community accepts Medicaid.** Only a handful of states require it. Ask each community directly, and ask what happens if your parent runs out of money and switches to Medicaid later.",
       ],
     },
-    { type: "p", text: "Medicaid has strict income and asset limits, and waiver programs can have waiting lists. Most states also look back at gifts and asset transfers made in the years before applying, so talk to your state Medicaid office or an elder law attorney before moving money." },
+    { type: "p", text: "Medicaid has strict income and asset limits, and waiver programs can have waiting lists. Most states also look back at gifts and asset transfers made in the years before applying, so talk to your state Medicaid office or an elder law attorney before moving money. See [Medicaid spend down and the 5-year look-back](/blogs/guides/medicaid-spend-down-look-back) for how it works." },
     { type: "h2", text: "8 other ways families pay for assisted living" },
     { type: "h3", text: "1. Your parent's income and savings" },
     { type: "p", text: "Social Security, pensions, retirement accounts and savings are where most families start. Add up monthly income first: it often covers more of the bill than people expect." },
