@@ -7,6 +7,7 @@ import { caregiverBurnout } from "./caregiver-burnout";
 import { costOfInHomeCare } from "./cost-of-in-home-care";
 import { dementiaDistraction } from "./dementia-distraction";
 import { getPaidCaringForParent } from "./get-paid-caring-for-parent";
+import { payForNursingHome } from "./how-to-pay-for-nursing-home-care";
 import { medicaidSpendDown } from "./medicaid-spend-down-look-back";
 import { payForAssistedLiving } from "./how-to-pay-for-assisted-living";
 import { dementiaCaregiverTips } from "./dementia-caregiver-tips";
@@ -33,7 +34,7 @@ export const BLOG = {
 };
 
 /** The pillar guide first, then newest first; on a tie, this order. */
-export const POSTS: Post[] = [caringForParentsAtHome, medicaidSpendDown, payForAssistedLiving, dementiaCaregiverTips, parentRefusesHelp, homeSafetyChecklist, inHomeVsAssistedLiving, respiteCare, signsParentNeedsHelp, powerOfAttorney, twentyFourHourCare, caregiverBurnout, getPaidCaringForParent, manageMultipleMedications, dementiaDistraction, costOfInHomeCare, thingsNotToSay].sort(
+export const POSTS: Post[] = [caringForParentsAtHome, payForNursingHome, medicaidSpendDown, payForAssistedLiving, dementiaCaregiverTips, parentRefusesHelp, homeSafetyChecklist, inHomeVsAssistedLiving, respiteCare, signsParentNeedsHelp, powerOfAttorney, twentyFourHourCare, caregiverBurnout, getPaidCaringForParent, manageMultipleMedications, dementiaDistraction, costOfInHomeCare, thingsNotToSay].sort(
   (a, b) => Number(!!b.pillar) - Number(!!a.pillar) || b.publishedAt.localeCompare(a.publishedAt),
 );
 

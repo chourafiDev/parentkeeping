@@ -212,7 +212,7 @@ export const inHomeVsAssistedLiving: Post = {
         },
         {
           q: "What's the difference between assisted living and a nursing home?",
-          a: "Assisted living helps with daily tasks in a home-like setting. Nursing homes provide 24-hour skilled nursing for people with serious medical needs.",
+          a: "Assisted living helps with daily tasks in a home-like setting. Nursing homes provide 24-hour skilled nursing for people with serious medical needs. See [does Medicare pay for nursing home care](/blogs/guides/how-to-pay-for-nursing-home-care#does-medicare-pay-for-nursing-home-care).",
         },
       ],
     },

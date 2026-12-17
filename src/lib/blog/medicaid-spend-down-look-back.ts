@@ -26,7 +26,7 @@ export const medicaidSpendDown: Post = {
     "Transfer of Assets policy, Utah Medicaid manual",
   ],
   body: [
-    { type: "p", text: "Dad needs nursing home care, his savings will last about a year, and someone at the hospital just said the words “spend down.” Then a friend warned you about a “look-back” that could block Medicaid if anyone moved money. It's confusing, and the stakes are high." },
+    { type: "p", text: "Dad needs [nursing home care](/blogs/guides/how-to-pay-for-nursing-home-care), his savings will last about a year, and someone at the hospital just said the words “spend down.” Then a friend warned you about a “look-back” that could block Medicaid if anyone moved money. It's confusing, and the stakes are high." },
     { type: "p", text: "This guide explains, in plain language, how Medicaid spend down works, what your parent can spend money on, how the 5-year look-back and its penalty work, and what a spouse at home can keep. It builds on our guide to [how to pay for assisted living](/blogs/guides/how-to-pay-for-assisted-living) and our [complete guide to caring for elderly parents at home](/blogs/guides/caring-for-elderly-parents-at-home)." },
     { type: "p", text: "**This is general information, not legal advice.** Medicaid rules vary by state, so check with your state Medicaid office or an elder law attorney before acting." },
     { type: "h2", text: "What is Medicaid spend down?" },

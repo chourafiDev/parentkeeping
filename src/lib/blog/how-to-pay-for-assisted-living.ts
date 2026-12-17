@@ -29,7 +29,7 @@ export const payForAssistedLiving: Post = {
   ],
   body: [
     { type: "p", text: "You've toured the community, Mom liked the garden, and then you saw the monthly price. For most families, that's the moment the real question starts: how do we actually pay for this?" },
-    { type: "p", text: "The short answer: most families combine several sources. This guide explains what Medicare and Medicaid really cover, the other options families use, and a step-by-step plan to make the numbers work. It's part of our [complete guide to caring for elderly parents at home](/blogs/guides/caring-for-elderly-parents-at-home), and a companion to our comparison of [in-home care vs assisted living](/blogs/guides/in-home-care-vs-assisted-living)." },
+    { type: "p", text: "The short answer: most families combine several sources. This guide explains what Medicare and Medicaid really cover, the other options families use, and a step-by-step plan to make the numbers work. It's part of our [complete guide to caring for elderly parents at home](/blogs/guides/caring-for-elderly-parents-at-home), and a companion to our comparison of [in-home care vs assisted living](/blogs/guides/in-home-care-vs-assisted-living). If your parent needs more medical care, see [how to pay for nursing home care](/blogs/guides/how-to-pay-for-nursing-home-care)." },
     { type: "h2", text: "How much does assisted living cost?" },
     { type: "p", text: "The national median for assisted living was $6,200 a month in 2025, according to the CareScout Cost of Care Survey. That's about $74,400 a year. Prices vary a lot by state and by how much care your parent needs, and many communities charge more as care needs rise." },
     { type: "h2", text: "Does Medicare pay for assisted living?" },
