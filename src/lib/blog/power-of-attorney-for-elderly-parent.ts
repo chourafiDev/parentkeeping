@@ -43,7 +43,7 @@ export const powerOfAttorney: Post = {
       type: "p",
       text: "If your parent has a stroke, a fall or a dementia diagnosis and can no longer manage their affairs, banks and doctors can't simply take instructions from you, even as their child. Without a power of attorney, the family may have to go to court for a guardianship or conservatorship, which is slower, costs more, and takes the choice away from your parent.",
     },
-    { type: "p", text: "A power of attorney lets your parent choose, in advance, who acts for them and how." },
+    { type: "p", text: "A power of attorney lets your parent choose, in advance, who acts for them and how. If dementia is a worry, set it up in the [early stages of dementia](/blogs/guides/stages-of-dementia), while your parent can still sign." },
 
     { type: "h2", text: "The types of power of attorney" },
     {

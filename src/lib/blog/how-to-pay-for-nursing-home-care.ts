@@ -28,7 +28,7 @@ export const payForNursingHome: Post = {
   ],
   body: [
     { type: "p", text: "Mom had a fall, three days in the hospital, and now the discharge planner says she needs a nursing home. Someone tells you “Medicare covers it.” Someone else says “only for a while.” Both are partly right, and the difference can cost tens of thousands of dollars." },
-    { type: "p", text: "This guide explains what a nursing home costs, exactly what Medicare pays and when it stops, how Medicaid works, and the other ways families cover the bill. It's part of our [complete guide to caring for elderly parents at home](/blogs/guides/caring-for-elderly-parents-at-home) and our series on paying for care, with [how to pay for assisted living](/blogs/guides/how-to-pay-for-assisted-living)." },
+    { type: "p", text: "This guide explains what a nursing home costs, exactly what Medicare pays and when it stops, how Medicaid works, and the other ways families cover the bill. It's part of our [complete guide to caring for elderly parents at home](/blogs/guides/caring-for-elderly-parents-at-home) and our series on paying for care, with [how to pay for assisted living](/blogs/guides/how-to-pay-for-assisted-living). If your parent has [late-stage dementia](/blogs/guides/stages-of-dementia#stage-7-severe-dementia-late-stage), long-term nursing home care is often part of the plan." },
     { type: "h2", text: "How much does a nursing home cost?" },
     { type: "p", text: "According to the CareScout 2025 Cost of Care Survey, the national median for a semi-private room was $315 a day, or $114,975 a year. That's about $9,580 a month. A private room costs more. Prices vary widely by state." },
     { type: "h2", text: "Does Medicare pay for nursing home care?" },
