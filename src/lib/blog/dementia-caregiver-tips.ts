@@ -94,7 +94,7 @@ export const dementiaCaregiverTips: Post = {
       ],
     },
     { type: "h2", text: "Plan ahead while you can" },
-    { type: "p", text: "In the early stages, your parent can still make decisions. Use that time to set up a [power of attorney](/blogs/guides/power-of-attorney-for-elderly-parent) and health care proxy, and talk about their wishes for later care. As needs grow, compare options like more help at home or memory care. Our guide to [in-home care vs assisted living](/blogs/guides/in-home-care-vs-assisted-living) can help." },
+    { type: "p", text: "In the early stages, your parent can still make decisions. Use that time to set up a [power of attorney](/blogs/guides/power-of-attorney-for-elderly-parent) and health care proxy, and talk about their wishes for later care. As needs grow, compare options like more help at home or memory care. Our guide to [in-home care vs assisted living](/blogs/guides/in-home-care-vs-assisted-living) can help, and our guide to [end-stage dementia and hospice](/blogs/guides/end-stage-dementia-hospice) covers the last stage." },
     { type: "h2", text: "FAQ" },
     {
       type: "faq",

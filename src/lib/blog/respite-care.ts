@@ -70,7 +70,7 @@ export const respiteCare: Post = {
     },
     {
       type: "p",
-      text: "**Hospice respite.** If your parent is in hospice, the hospice team can arrange a short inpatient stay so you can rest. Medicare covers it ([see below](#who-pays-for-respite-care)).",
+      text: "**Hospice respite.** If your parent is in hospice, the hospice team can arrange a short inpatient stay so you can rest. Medicare covers it ([see below](#who-pays-for-respite-care)). If your parent has advanced dementia, see [hospice for dementia](/blogs/guides/end-stage-dementia-hospice).",
     },
 
     { type: "h2", text: "How much does respite care cost?" },

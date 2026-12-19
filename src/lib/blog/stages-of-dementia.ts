@@ -100,7 +100,7 @@ export const stagesOfDementia: Post = {
         "Focus on comfort: gentle touch, familiar music, soft voices, clean and comfortable skin.",
         "Ask about safe eating and drinking, as swallowing changes raise the risk of choking and pneumonia.",
         "Arrange [24-hour care](/blogs/guides/24-hour-care-at-home) at home or in a care facility. Our guide on [how to pay for nursing home care](/blogs/guides/how-to-pay-for-nursing-home-care) explains what Medicare and Medicaid cover.",
-        "Ask the doctor about hospice. Hospice teams focus on comfort and support the whole family, at home or in a facility.",
+        "Ask the doctor about [hospice for dementia](/blogs/guides/end-stage-dementia-hospice). Hospice teams focus on comfort and support the whole family, at home or in a facility.",
       ],
     },
     { type: "h2", text: "Living with uncertainty" },

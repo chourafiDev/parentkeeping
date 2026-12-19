@@ -172,7 +172,7 @@ export const caringForParentsAtHome: Post = {
     { type: "h2", text: "8. If your parent has dementia" },
     {
       type: "p",
-      text: "[Dementia care at home](/blogs/guides/dementia-caregiver-tips) changes the work: routines matter more, nights can be harder, and arguing rarely helps. Two skills make the biggest difference: keeping a steady daily routine, and redirecting rather than correcting. Our guide to [useful distraction techniques for dementia caregivers](/blogs/guides/dementia-distraction-techniques) covers 12 of them, plus repeated questions and sundowning, and [the 7 stages of dementia](/blogs/guides/stages-of-dementia) explains what to expect. The Alzheimer's Association's free 24/7 Helpline is at 800-272-3900.",
+      text: "[Dementia care at home](/blogs/guides/dementia-caregiver-tips) changes the work: routines matter more, nights can be harder, and arguing rarely helps. Two skills make the biggest difference: keeping a steady daily routine, and redirecting rather than correcting. Our guide to [useful distraction techniques for dementia caregivers](/blogs/guides/dementia-distraction-techniques) covers 12 of them, plus repeated questions and sundowning, and [the 7 stages of dementia](/blogs/guides/stages-of-dementia) explains what to expect, through [end-stage dementia](/blogs/guides/end-stage-dementia-hospice) and hospice. The Alzheimer's Association's free 24/7 Helpline is at 800-272-3900.",
     },
 
     { type: "h2", text: "9. Look after yourself too" },
