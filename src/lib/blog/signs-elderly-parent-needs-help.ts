@@ -124,7 +124,7 @@ export const signsParentNeedsHelp: Post = {
     },
     {
       type: "p",
-      text: "**What it can mean:** sudden confusion can be a medical problem, like an infection or a medication issue, and needs a doctor quickly. Slow, steady changes can be a sign of the [early stages of dementia](/blogs/guides/stages-of-dementia#stage-3-mild-cognitive-impairment).",
+      text: "**What it can mean:** sudden confusion can be a medical problem, like [an infection](/blogs/guides/uti-in-elderly) or a medication issue, and needs a doctor quickly. Slow, steady changes can be a sign of the [early stages of dementia](/blogs/guides/stages-of-dementia#stage-3-mild-cognitive-impairment).",
     },
     {
       type: "p",

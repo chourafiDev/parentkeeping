@@ -114,7 +114,7 @@ export const caringForParentsAtHome: Post = {
     },
     {
       type: "p",
-      text: "Ask the doctor or pharmacist whether any of your parent's medications affect balance; the CDC lists some sedatives, antidepressants and even over-the-counter medicines among fall risk factors (CDC). Ask too about a balance or strength program.",
+      text: "Ask the doctor or pharmacist whether any of your parent's medications affect balance; the CDC lists some sedatives, antidepressants and even over-the-counter medicines among fall risk factors (CDC). Ask too about a balance or strength program. Sudden confusion or new falls can also come from an infection, so learn the [UTI symptoms in elderly](/blogs/guides/uti-in-elderly) parents.",
     },
 
     { type: "h2", text: "5. Sort out the legal and money papers" },

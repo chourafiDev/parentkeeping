@@ -104,7 +104,7 @@ export const stagesOfDementia: Post = {
       ],
     },
     { type: "h2", text: "Living with uncertainty" },
-    { type: "p", text: "It's natural to want a clear timeline, but dementia rarely follows one. Some people stay in one stage for years; others move faster, especially after an illness or hospital stay. Stages can also overlap. Use them as a guide to plan ahead, not a countdown." },
+    { type: "p", text: "It's natural to want a clear timeline, but dementia rarely follows one. Some people stay in one stage for years; others move faster, especially [after an illness](/blogs/guides/uti-in-elderly) or hospital stay. Stages can also overlap. Use them as a guide to plan ahead, not a countdown." },
     { type: "p", text: "You don't have to face any stage alone. The Alzheimer's Association 24/7 Helpline (800-272-3900) offers free, confidential support any time." },
     { type: "h2", text: "FAQ" },
     {

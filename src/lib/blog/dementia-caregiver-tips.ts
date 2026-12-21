@@ -58,7 +58,7 @@ export const dementiaCaregiverTips: Post = {
       ],
     },
     { type: "h2", text: "7. Keep meals simple and watch hydration" },
-    { type: "p", text: "People with dementia can forget to eat or drink, or forget they just did. Serve meals at set times, one or two foods at a time, and try finger foods if utensils get hard. Offer water, juice or soup through the day. Tell their doctor about weight loss or trouble swallowing." },
+    { type: "p", text: "People with dementia can forget to eat or drink, or forget they just did. Serve meals at set times, one or two foods at a time, and try finger foods if utensils get hard. Offer water, juice or soup through the day. Tell their doctor about weight loss or trouble swallowing. Low fluids raise the risk of a [UTI in elderly adults](/blogs/guides/uti-in-elderly)." },
     { type: "h2", text: "8. Make the home safe, and plan for wandering" },
     { type: "p", text: "Lock away medicines, cleaning products, sharp tools and car keys. Add night lights, remove tripping hazards, and consider stove knob covers. If your parent might wander, add door alarms or chimes and have them wear a medical ID bracelet with your phone number. Our [home safety checklist for seniors](/blogs/guides/home-safety-checklist-for-seniors) walks you through every room, with a [dementia section](/blogs/guides/home-safety-checklist-for-seniors#extra-steps-for-a-parent-with-dementia)." },
     { type: "h2", text: "9. Take charge of medications" },
