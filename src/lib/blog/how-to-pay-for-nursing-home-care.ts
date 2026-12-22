@@ -77,7 +77,7 @@ export const payForNursingHome: Post = {
     { type: "p", text: "Our guide to [Medicaid spend down and the 5-year look-back](/blogs/guides/medicaid-spend-down-look-back) explains each of these step by step. Also check that the nursing home accepts Medicaid, and ask what happens if your parent starts as private-pay and switches later." },
     { type: "h2", text: "Other ways to pay" },
     { type: "h3", text: "Your parent's savings and income" },
-    { type: "p", text: "Most long-term residents start by paying privately from savings, pensions and Social Security, then move to Medicaid once savings run low. Planning this path from day one avoids costly mistakes." },
+    { type: "p", text: "Most long-term residents start by paying privately from savings, pensions and Social Security, then move to Medicaid once savings run low. Planning this path from day one avoids costly mistakes. If you help pay, [you may be able to claim your parent and deduct medical costs](/blogs/guides/claim-parent-as-dependent)." },
     { type: "h3", text: "Long-term care insurance" },
     { type: "p", text: "If your parent has a policy, it may pay a daily amount toward nursing home care. Call the insurer early, check the waiting period, and ask how long benefits last." },
     { type: "h3", text: "Veterans benefits" },

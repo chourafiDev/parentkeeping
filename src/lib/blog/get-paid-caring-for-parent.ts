@@ -206,7 +206,7 @@ export const getPaidCaringForParent: Post = {
       type: "ul",
       items: [
         "**Medicare** doesn't pay family members for care. If your parent has dementia, ask their doctor about Medicare's GUIDE program, which can cover up to $2,500 a year of respite care so you can take a break ([CMS](https://www.cms.gov/priorities/innovation/innovation-models/guide)).",
-        "**Federal caregiver tax credits** have been proposed in Congress, such as the Credit for Caring Act, but none has passed. Some states offer their own caregiver tax credits; check your state's tax agency.",
+        "**Federal caregiver tax credits** have been proposed in Congress, such as the Credit for Caring Act, but none has passed. Some states offer their own caregiver tax credits; check your state's tax agency. If you're the family member who pays for a parent's care, federal tax breaks already exist: see [can I claim my parent as a dependent](/blogs/guides/claim-parent-as-dependent).",
       ],
     },
 

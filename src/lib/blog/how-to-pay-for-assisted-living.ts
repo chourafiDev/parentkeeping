@@ -61,7 +61,7 @@ export const payForAssistedLiving: Post = {
     { type: "h3", text: "6. Family contributions" },
     { type: "p", text: "Siblings often share the cost. Agree on each person's share in writing, and decide what happens if one person can't pay. If one family member gives hands-on care instead of money, a [caregiver agreement](/products/caregiver-agreement-template) makes the arrangement clear and fair." },
     { type: "h3", text: "7. Tax breaks" },
-    { type: "p", text: "Part of assisted living costs may count as a deductible medical expense, especially for a parent who is chronically ill. If you pay for a parent, you may also be able to claim them as a dependent. Ask a tax professional before filing." },
+    { type: "p", text: "Part of assisted living costs may count as a deductible medical expense, especially for a parent who is chronically ill. If you pay for a parent, [you may be able to claim your parent and deduct medical costs](/blogs/guides/claim-parent-as-dependent). Ask a tax professional before filing." },
     { type: "h3", text: "8. Bridge options" },
     { type: "p", text: "While you wait for a house sale or a VA claim, some families use a short-term bridge loan. Use these with care and only with a clear payoff plan." },
     { type: "h2", text: "A step-by-step plan" },

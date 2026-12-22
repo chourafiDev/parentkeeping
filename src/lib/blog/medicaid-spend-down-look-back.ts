@@ -59,7 +59,7 @@ export const medicaidSpendDown: Post = {
         "**Pay family caregivers, properly.** A relative can be paid for care at a fair rate, but only with a written agreement signed before the care is given. Without one, Medicaid may treat those payments as gifts. Our [Caregiver Agreement Template](/products/caregiver-agreement-template) is built for exactly this, and our guide to [getting paid for caring for a parent](/blogs/guides/get-paid-caring-for-parent) explains how it works.",
       ],
     },
-    { type: "p", text: "Keep every receipt. Medicaid will ask where the money went." },
+    { type: "p", text: "Keep every receipt. Medicaid will ask where the money went. If you pay some of the bills yourself, you may be able to [claim your parent as a dependent](/blogs/guides/claim-parent-as-dependent)." },
     { type: "h2", text: "The 5-year look-back, explained" },
     { type: "p", text: "When your parent applies for long-term care Medicaid, the state reviews their finances for the previous five years. Under federal law, transfers of non-exempt income or assets made during the 60 months before the month of application must be reviewed. California has its own, different rules." },
     { type: "p", text: "The state is looking for gifts and sales below fair value: money given to children or grandchildren, a house sold to a relative for $1, or large cash withdrawals with no explanation." },
