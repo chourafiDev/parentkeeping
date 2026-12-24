@@ -61,6 +61,7 @@ export const payForNursingHome: Post = {
     },
     { type: "p", text: "**Tip:** Ask at the hospital whether your parent is admitted as an inpatient or kept “under observation.” Observation days don't count toward the 3-day stay." },
     { type: "p", text: "Some Medigap supplement plans cover the $217 daily coinsurance for days 21 to 100. Check your parent's plan." },
+    { type: "p", text: "If your parent can go home instead, Medicare may pay for nursing and therapy there. See [does Medicare cover home health care](/blogs/guides/does-medicare-cover-home-health-care)." },
     { type: "p", text: "For end-of-life care, see what [Medicare's hospice benefit covers](/blogs/guides/end-stage-dementia-hospice#what-medicare-covers-for-hospice)." },
     { type: "h2", text: "Does Medicaid pay for nursing home care?" },
     { type: "p", text: "**Yes.** For long-term nursing home stays, Medicaid is where most families end up. Unlike assisted living, Medicaid covers the full nursing home bill, including room and board, for people who qualify." },

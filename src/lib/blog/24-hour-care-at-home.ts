@@ -123,7 +123,7 @@ export const twentyFourHourCare: Post = {
     { type: "h2", text: "Who pays for 24-hour home care?" },
     {
       type: "p",
-      text: "**Medicare doesn't.** Medicare's home health benefit covers part-time skilled care for people who are homebound. It doesn't pay for 24-hour care at home, or for personal care like bathing and dressing when that's the only care needed (Medicare.gov).",
+      text: "**Medicare doesn't.** [Medicare only covers part-time home health care](/blogs/guides/does-medicare-cover-home-health-care): its home health benefit covers part-time skilled care for people who are homebound. It doesn't pay for 24-hour care at home, or for personal care like bathing and dressing when that's the only care needed (Medicare.gov).",
     },
     {
       type: "p",

@@ -166,7 +166,7 @@ export const caringForParentsAtHome: Post = {
     },
     {
       type: "p",
-      text: "Home care costs add up quickly. Our guide to the [cost of in-home care for elderly parents](/blogs/guides/cost-of-in-home-care) gives current national prices and explains what Medicare and Medicaid do and don't cover. Your local Area Agency on Aging can tell you what help is available near your parent; find it through the Eldercare Locator at 1-800-677-1116. Weighing a move? Compare [in-home care vs assisted living](/blogs/guides/in-home-care-vs-assisted-living) on cost, safety and lifestyle, and see [how to pay for assisted living](/blogs/guides/how-to-pay-for-assisted-living) or [how to pay for nursing home care](/blogs/guides/how-to-pay-for-nursing-home-care).",
+      text: "Home care costs add up quickly. Our guide to the [cost of in-home care for elderly parents](/blogs/guides/cost-of-in-home-care) gives current national prices and explains what Medicare and Medicaid do and don't cover. After a hospital stay or a fall, ask [does Medicare cover home health care](/blogs/guides/does-medicare-cover-home-health-care): it often pays in full for part-time nursing and therapy. Your local Area Agency on Aging can tell you what help is available near your parent; find it through the Eldercare Locator at 1-800-677-1116. Weighing a move? Compare [in-home care vs assisted living](/blogs/guides/in-home-care-vs-assisted-living) on cost, safety and lifestyle, and see [how to pay for assisted living](/blogs/guides/how-to-pay-for-assisted-living) or [how to pay for nursing home care](/blogs/guides/how-to-pay-for-nursing-home-care).",
     },
 
     { type: "h2", text: "8. If your parent has dementia" },

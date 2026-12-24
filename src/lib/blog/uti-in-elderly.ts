@@ -98,7 +98,7 @@ export const utiInElderly: Post = {
     { type: "p", text: "Before you call, note: when the change started, what you've seen, what they've been drinking, and any new medicines. That information helps the doctor decide quickly." },
     { type: "h2", text: "Treatment and recovery" },
     { type: "p", text: "UTIs are treated with antibiotics prescribed by a doctor. Help your parent take every dose, at the right times, until the course is finished, even if they feel better sooner. Offer fluids often, unless the doctor has limited them." },
-    { type: "p", text: "Confusion from an infection usually improves as the infection clears, but it can take days, sometimes longer. Keep the routine calm and familiar meanwhile. If confusion doesn't improve, tell the doctor." },
+    { type: "p", text: "Confusion from an infection usually improves as the infection clears, but it can take days, sometimes longer. Keep the routine calm and familiar meanwhile. If confusion doesn't improve, tell the doctor. If your parent comes home from the hospital weak or needing care, ask whether they qualify for [Medicare home health care](/blogs/guides/does-medicare-cover-home-health-care)." },
     { type: "p", text: "If your parent takes several medicines, make sure the doctor and pharmacist check for interactions with the antibiotic. Our guide to [managing multiple medications](/blogs/guides/manage-multiple-medications) helps you keep an up-to-date list." },
     { type: "h2", text: "How to help prevent UTIs" },
     {

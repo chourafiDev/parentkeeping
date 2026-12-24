@@ -148,7 +148,7 @@ export const homeSafetyChecklist: Post = {
       ],
     },
     { type: "h2", text: "When home changes aren't enough" },
-    { type: "p", text: "A safer home buys time, but it can't fix everything. If your parent keeps falling, is confused at night, or can't manage alone even with changes, it may be time for more help. Our guide to the [10 signs your elderly parent needs help](/blogs/guides/signs-elderly-parent-needs-help) explains what to watch for, and our comparison of [in-home care vs assisted living](/blogs/guides/in-home-care-vs-assisted-living) helps you weigh the next step." },
+    { type: "p", text: "A safer home buys time, but it can't fix everything. If your parent keeps falling, is confused at night, or can't manage alone even with changes, it may be time for more help. After a fall, ask the doctor about [Medicare home health care](/blogs/guides/does-medicare-cover-home-health-care), which can bring a nurse or physical therapist to the house. Our guide to the [10 signs your elderly parent needs help](/blogs/guides/signs-elderly-parent-needs-help) explains what to watch for, and our comparison of [in-home care vs assisted living](/blogs/guides/in-home-care-vs-assisted-living) helps you weigh the next step." },
     { type: "h2", text: "FAQ" },
     {
       type: "faq",
