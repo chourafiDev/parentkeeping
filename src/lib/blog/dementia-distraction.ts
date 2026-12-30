@@ -10,6 +10,7 @@ export const dementiaDistraction: Post = {
   category: "Dementia care",
   tags: ["Dementia", "Redirection", "Sundowning"],
   publishedAt: "2026-10-12",
+  updatedAt: "2026-12-30",
   cover: {
     file: "dementia-distraction-techniques.webp",
     width: 2000,
@@ -19,7 +20,7 @@ export const dementiaDistraction: Post = {
   },
   sources: [
     "Caregiver's Guide to Understanding Dementia Behaviors, Family Caregiver Alliance",
-    "Alzheimer's Caregiving Tips: Sundowning, National Institute on Aging",
+    "Coping With Agitation, Aggression, and Sundowning in Alzheimer's Disease, National Institute on Aging",
     "Tips for Managing Agitation, Aggression, and Sundowning, NIA ADEAR",
   ],
   body: [
@@ -45,7 +46,7 @@ export const dementiaDistraction: Post = {
     { type: "h2", text: "The three-step method: acknowledge, join, redirect" },
     {
       type: "p",
-      text: "The Family Caregiver Alliance's Caregiver's Guide to Understanding Dementia Behaviors advises connecting with the person on a feeling level before you redirect. In practice:",
+      text: "The Family Caregiver Alliance's [Caregiver's Guide to Understanding Dementia Behaviors](https://www.caregiver.org/resource/caregivers-guide-understanding-dementia-behaviors/) advises connecting with the person on a feeling level before you redirect. In practice:",
     },
     {
       type: "ol",
@@ -116,7 +117,7 @@ export const dementiaDistraction: Post = {
     },
     {
       type: "p",
-      text: "**Sundowning.** Late afternoon and evening can bring more confusion and restlessness. The National Institute on Aging suggests watching for early signs in the late afternoon, listening calmly to concerns, and keeping a predictable routine. Plan calm activities for that time of day, turn lights on before it gets dark and keep the evening quiet. If sundowning keeps happening, talk to the doctor; pain, a sleep problem or another illness can be behind it.",
+      text: "**Sundowning.** Late afternoon and evening can bring more confusion and restlessness. The [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning) suggests sticking to a schedule, getting some sunlight each day, and avoiding caffeine and long naps late in the day. Plan calm activities for that time of day, turn lights on before it gets dark and keep the evening quiet. If sundowning keeps happening, talk to the doctor; pain, a sleep problem or another illness can be behind it.",
     },
     { type: "h2", text: "What to avoid" },
     {
@@ -135,7 +136,7 @@ export const dementiaDistraction: Post = {
     },
     {
       type: "p",
-      text: "For advice day or night, the Alzheimer's Association runs a free 24/7 Helpline at 800-272-3900. NIA's Alzheimer's and related Dementias Education and Referral (ADEAR) Center is at 800-438-4380.",
+      text: "For advice day or night, the Alzheimer's Association runs a [free 24/7 Helpline](https://www.alz.org/help-support/resources/helpline) at 800-272-3900. NIA's [Alzheimer's and related Dementias Education and Referral (ADEAR) Center](https://www.nia.nih.gov/about/alzheimers-and-dementia/about-adear-center) is at 800-438-4380.",
     },
     { type: "h2", text: "Write down what works" },
     {

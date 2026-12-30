@@ -23,6 +23,7 @@ export const endStageDementiaHospice: Post = {
   sources: [
     "Hospice care, Medicare.gov",
     "Medicare Hospice Benefit Guidelines for Dementia, Center to Advance Palliative Care",
+    "Palliative Care in Advanced Dementia, American Family Physician, American Academy of Family Physicians, 2019",
     "24/7 Helpline, Alzheimer's Association",
   ],
   body: [
@@ -48,7 +49,7 @@ export const endStageDementiaHospice: Post = {
     { type: "p", text: "Hospice is care focused on comfort, not cure. A team of a doctor, nurses, aides, a social worker, a chaplain and volunteers comes to wherever your parent lives: at home, in assisted living or in a nursing home. They manage pain and symptoms, provide equipment and supplies, and support the family, including grief support after your parent dies." },
     { type: "h2", text: "When does a person with dementia qualify for hospice?" },
     { type: "p", text: "Under Medicare, a person qualifies for hospice when their hospice doctor and regular doctor certify a life expectancy of 6 months or less, and they choose comfort care instead of treatment to cure the illness." },
-    { type: "p", text: "Because dementia progresses so unpredictably, hospices use specific guidelines. According to the Center to Advance Palliative Care, the Medicare guidelines for advanced dementia look for two things:" },
+    { type: "p", text: "Because dementia progresses so unpredictably, hospices use specific guidelines. According to the Center to Advance Palliative Care, the Medicare guidelines for advanced dementia look for two things (the [American Academy of Family Physicians](https://www.aafp.org/afp/2019/0401/p456) describes the same two):" },
     {
       type: "ul",
       items: [
@@ -58,7 +59,7 @@ export const endStageDementiaHospice: Post = {
     },
     { type: "p", text: "You don't have to work this out yourself. Ask your parent's doctor for a hospice referral, or call a hospice directly and ask for an evaluation. It's free and doesn't commit you to anything. If your parent doesn't qualify yet, ask about **palliative care**, which offers comfort-focused support at any stage." },
     { type: "h2", text: "What Medicare covers for hospice" },
-    { type: "p", text: "Medicare Part A covers hospice for people who qualify. According to Medicare.gov, your parent pays:" },
+    { type: "p", text: "Medicare Part A covers hospice for people who qualify. According to [Medicare.gov](https://www.medicare.gov/coverage/hospice-care), your parent pays:" },
     {
       type: "table",
       head: ["What", "What your parent pays"],
@@ -104,7 +105,7 @@ export const endStageDementiaHospice: Post = {
         "Accept the hospice social worker and chaplain's support.",
         "Let others take shifts. Our guide to [respite care](/blogs/guides/respite-care) has more options.",
         "Watch for the signs of [caregiver burnout](/blogs/guides/caregiver-burnout).",
-        "Call the Alzheimer's Association 24/7 Helpline at 800-272-3900 any time you need to talk.",
+        "Call the [Alzheimer's Association 24/7 Helpline](https://www.alz.org/help-support/resources/helpline) at 800-272-3900 any time you need to talk.",
       ],
     },
     { type: "p", text: "For the day-to-day care that comes before this stage, see our [10 tips for dementia caregivers](/blogs/guides/dementia-caregiver-tips)." },

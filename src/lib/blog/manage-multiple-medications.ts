@@ -29,7 +29,7 @@ export const manageMultipleMedications: Post = {
     },
     {
       type: "p",
-      text: "You're not imagining it. In a national study, the share of Americans 65 and older taking five or more prescription medications tripled between 1988 and 2010, to about 39% (Charlesworth et al., Journals of Gerontology). More medications means more refills, more doctors who don't talk to each other, and more ways for something to slip.",
+      text: "You're not imagining it. In a national study, the share of Americans 65 and older taking five or more prescription medications tripled between 1988 and 2010, to about 39% ([Charlesworth et al., Journals of Gerontology](https://pmc.ncbi.nlm.nih.gov/articles/PMC4573668/)). More medications means more refills, more doctors who don't talk to each other, and more ways for something to slip.",
     },
     {
       type: "p",
@@ -77,7 +77,7 @@ export const manageMultipleMedications: Post = {
     { type: "h2", text: "4. Ask about Medicare's free medication review" },
     {
       type: "p",
-      text: "If your parent has a Medicare Part D drug plan and takes several medications for chronic conditions, they may qualify for the plan's Medication Therapy Management program. It typically includes a one-on-one comprehensive medication review with a pharmacist and a written medication list and action plan, at no extra cost. Each plan sets its own criteria, often based on the number of medications, chronic conditions and yearly drug costs (NCOA). Call the number on the plan card and ask.",
+      text: "If your parent has a Medicare Part D drug plan and takes several medications for chronic conditions, they may qualify for the plan's Medication Therapy Management program. It typically includes a one-on-one comprehensive medication review with a pharmacist and a written medication list and action plan, at no extra cost. Each plan sets its own criteria, often based on the number of medications, chronic conditions and yearly drug costs ([NCOA](https://www.ncoa.org/article/medication-therapy-management/)). Call the number on the plan card and ask.",
     },
     { type: "h2", text: "5. Build a simple weekly routine" },
     { type: "p", text: "Medication management tips only work if they fit into a real week. A few that families use:" },

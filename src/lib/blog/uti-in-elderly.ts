@@ -30,7 +30,7 @@ export const utiInElderly: Post = {
     { type: "p", text: "Urinary tract infections (UTIs) are common in older adults, and they often don't look like UTIs at all. This guide explains the signs to watch for, what else can cause sudden confusion, when to call the doctor, and how to help prevent UTIs. It's part of our [complete guide to caring for elderly parents at home](/blogs/guides/caring-for-elderly-parents-at-home)." },
     { type: "p", text: "**This is general information, not medical advice.** Always talk to your parent's doctor about symptoms, testing and treatment." },
     { type: "h2", text: "Why UTIs look different in older adults" },
-    { type: "p", text: "In younger people, a UTI usually means burning, urgency and needing to go often. In older adults, those classic signs may be mild or missing. A 2024 practice guideline in European Urology Focus notes that UTIs in older people often show up as confusion or a drop in how well someone functions, rather than typical urinary symptoms." },
+    { type: "p", text: "In younger people, a UTI usually means burning, urgency and needing to go often. In older adults, those classic signs may be mild or missing. A [2024 practice guideline in European Urology Focus](https://pubmed.ncbi.nlm.nih.gov/39217017/) notes that UTIs in older people often show up as confusion or a drop in how well someone functions, rather than typical urinary symptoms." },
     { type: "p", text: "Other reasons UTIs are harder to spot:" },
     {
       type: "ul",
@@ -73,8 +73,8 @@ export const utiInElderly: Post = {
     { type: "h3", text: "Symptoms in elderly women" },
     { type: "p", text: "UTIs are more common in women, and the risk rises after menopause. Older women may notice the classic burning and urgency, but many show only confusion, fatigue or new incontinence. Recurrent UTIs are worth discussing with the doctor, as prevention options exist for postmenopausal women." },
     { type: "h2", text: "Sudden confusion: is it always a UTI?" },
-    { type: "p", text: "No, and this matters. Sudden confusion (often called delirium) is a medical warning sign that always deserves a call to the doctor. A UTI is one possible cause, but there are others. As Harvard Health explains, confusion can also come from medication side effects, dehydration or metabolic problems." },
-    { type: "p", text: "There's another twist. Many older adults have bacteria in their urine with no infection at all, called **asymptomatic bacteriuria**. The European guideline says it does not require treatment, and treating it anyway can cause side effects and antibiotic resistance, and can miss the real cause of the confusion." },
+    { type: "p", text: "No, and this matters. Sudden confusion (often called delirium) is a medical warning sign that always deserves a call to the doctor. A UTI is one possible cause, but there are others. As [Harvard Health explains](https://www.harvardhealth.org/bladder-and-bowel/new-thinking-about-urinary-tract-infections), confusion can also come from medication side effects, dehydration or metabolic problems." },
+    { type: "p", text: "There's another twist. Many older adults have bacteria in their urine with no infection at all, called **asymptomatic bacteriuria**. The European guideline says it does not require treatment, and treating it anyway can cause side effects and antibiotic resistance, and can miss the real cause of the confusion. The [CDC](https://www.cdc.gov/uti/about/index.html) also says most people with it don't need treatment." },
     { type: "p", text: "So a “positive” urine test alone doesn't always mean a UTI. Good questions to ask the doctor:" },
     {
       type: "ul",

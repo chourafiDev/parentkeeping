@@ -36,7 +36,7 @@ export const stagesOfDementia: Post = {
       caption: "Global Deterioration Scale (Dr. Barry Reisberg), via the Fisher Center for Alzheimer's Research Foundation. Typical lengths are averages for Alzheimer's disease; every person differs.",
     },
     { type: "h2", text: "Where the 7 stages come from" },
-    { type: "p", text: "The 7-stage model is the Global Deterioration Scale, developed by Dr. Barry Reisberg at NYU and published in 1982. According to the Fisher Center for Alzheimer's Research Foundation, stages 1 to 3 are pre-dementia stages, and stages 4 to 7 are when dementia progressively sets in." },
+    { type: "p", text: "The 7-stage model is the Global Deterioration Scale, developed by Dr. Barry Reisberg at NYU and published in 1982. According to the [Fisher Center for Alzheimer's Research Foundation](https://www.alzinfo.org/understand-alzheimers/clinical-stages-of-alzheimers/), stages 1 to 3 are pre-dementia stages, and stages 4 to 7 are when dementia progressively sets in." },
     { type: "p", text: "The scale was built around Alzheimer's disease, the most common type of dementia. Other types, such as vascular or Lewy body dementia, can follow a different path. The time ranges below are averages, and every person is different. Doctors often simplify the same journey into three stages: early (mild), middle (moderate) and late (severe)." },
     { type: "h2", text: "Stage 1: No decline" },
     { type: "p", text: "Your parent has no memory problems or other symptoms. Life is normal." },
@@ -105,7 +105,7 @@ export const stagesOfDementia: Post = {
     },
     { type: "h2", text: "Living with uncertainty" },
     { type: "p", text: "It's natural to want a clear timeline, but dementia rarely follows one. Some people stay in one stage for years; others move faster, especially [after an illness](/blogs/guides/uti-in-elderly) or hospital stay. Stages can also overlap. Use them as a guide to plan ahead, not a countdown." },
-    { type: "p", text: "You don't have to face any stage alone. The Alzheimer's Association 24/7 Helpline (800-272-3900) offers free, confidential support any time." },
+    { type: "p", text: "You don't have to face any stage alone. The [Alzheimer's Association 24/7 Helpline](https://www.alz.org/help-support/resources/helpline) (800-272-3900) offers free, confidential support any time." },
     { type: "h2", text: "FAQ" },
     {
       type: "faq",

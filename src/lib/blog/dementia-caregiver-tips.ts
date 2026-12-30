@@ -26,7 +26,7 @@ export const dementiaCaregiverTips: Post = {
   ],
   body: [
     { type: "p", text: "Some days Mom knows exactly who you are. Other days she asks when her own mother is coming to visit. Caring for a parent with dementia means learning a new way to talk, plan and keep your patience, often while you're grieving the parent you used to know." },
-    { type: "p", text: "You're far from alone. The Alzheimer's Association reports that nearly 13 million family members and friends provided more than 19 billion hours of unpaid care last year. These 10 tips come from what works for families day to day, and they're part of our [complete guide to caring for elderly parents at home](/blogs/guides/caring-for-elderly-parents-at-home). Not sure what's coming next? See the [7 stages of dementia](/blogs/guides/stages-of-dementia)." },
+    { type: "p", text: "You're far from alone. The [Alzheimer's Association reports](https://www.alz.org/news/2026/facts-figures-report-brain-health) that nearly 13 million family members and friends provided more than 19 billion hours of unpaid care last year. These 10 tips come from what works for families day to day, and they're part of our [complete guide to caring for elderly parents at home](/blogs/guides/caring-for-elderly-parents-at-home). Not sure what's coming next? See the [7 stages of dementia](/blogs/guides/stages-of-dementia)." },
     { type: "h2", text: "1. Build a steady daily routine" },
     { type: "p", text: "Routine is the most powerful tool you have. When meals, bathing, walks and bedtime happen at about the same time each day, your parent doesn't have to remember what comes next. That lowers anxiety and resistance. Keep the order the same even when the exact times slip. See the [sample daily routine](#a-sample-daily-routine) below." },
     { type: "h2", text: "2. Keep communication simple" },
@@ -70,7 +70,7 @@ export const dementiaCaregiverTips: Post = {
       items: [
         "Line up regular [respite care](/blogs/guides/respite-care), even a few hours a week.",
         "Join a dementia caregiver support group, in person or online.",
-        "Call the Alzheimer's Association 24/7 Helpline at 800-272-3900 for free, confidential advice any time, day or night.",
+        "Call the [Alzheimer's Association 24/7 Helpline](https://www.alz.org/help-support/resources/helpline) at 800-272-3900 for free, confidential advice any time, day or night.",
         "Know the warning signs of [caregiver burnout](/blogs/guides/caregiver-burnout), and act early.",
       ],
     },
