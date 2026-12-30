@@ -1,18 +1,20 @@
 import type { Post } from "./types";
 
 // Paying-for-care cluster, post 3 (completes it with assisted living and Medicaid spend down).
-// Medicare SNF figures are for 2026 ($1,736 deductible, $217 a day): update every January.
+// Medicare SNF figures are for 2027 ($1,776 deductible, $222 a day), read on Medicare.gov
+// on Dec 30, 2026. Update every January.
 export const payForNursingHome: Post = {
   slug: "how-to-pay-for-nursing-home-care",
   title: "How to Pay for Nursing Home Care: Costs, Medicare, Medicaid and Other Options",
   seo: {
-    title: "How to Pay for a Nursing Home (Does Medicare Pay? 2026 Costs)",
+    title: "How to Pay for a Nursing Home (Does Medicare Pay? 2027 Costs)",
     description:
       "A nursing home costs about $9,600 a month. Here's exactly what Medicare pays (and when it stops), how Medicaid works, and every other way families cover the bill.",
   },
   category: "Costs",
   tags: ["Nursing home", "Medicare", "Paying for care"],
   publishedAt: "2026-12-17",
+  updatedAt: "2026-12-30",
   cover: {
     file: "how-to-pay-for-nursing-home-care.webp",
     width: 2000,
@@ -41,15 +43,16 @@ export const payForNursingHome: Post = {
         "Their doctor says they need daily skilled nursing or therapy, such as rehab after a hip fracture or stroke.",
       ],
     },
-    { type: "p", text: "For each benefit period in 2026, your parent pays:" },
+    { type: "p", text: "For each benefit period in 2027, your parent pays ([Medicare.gov](https://www.medicare.gov/coverage/skilled-nursing-facility-snf-care)):" },
     {
       type: "table",
-      head: ["Days in a skilled nursing facility", "What your parent pays (2026)"],
+      head: ["Days in a skilled nursing facility", "What your parent pays (2027)"],
       rows: [
-        ["Days 1 to 20", "$0 a day, after the $1,736 Part A deductible"],
-        ["Days 21 to 100", "$217 a day"],
+        ["Days 1 to 20", "$0 a day, after the $1,776 Part A deductible"],
+        ["Days 21 to 100", "$222 a day"],
         ["Day 101 and after", "All costs"],
       ],
+      note: "In 2026, the deductible was $1,736 and days 21 to 100 cost $217 a day.",
     },
     { type: "p", text: "Two things catch families off guard:" },
     {
@@ -60,7 +63,7 @@ export const payForNursingHome: Post = {
       ],
     },
     { type: "p", text: "**Tip:** Ask at the hospital whether your parent is admitted as an inpatient or kept “under observation.” Observation days don't count toward the 3-day stay." },
-    { type: "p", text: "Some Medigap supplement plans cover the $217 daily coinsurance for days 21 to 100. Check your parent's plan." },
+    { type: "p", text: "Some Medigap supplement plans cover the $222 daily coinsurance for days 21 to 100. Check your parent's plan." },
     { type: "p", text: "If your parent can go home instead, Medicare may pay for nursing and therapy there. See [does Medicare cover home health care](/blogs/guides/does-medicare-cover-home-health-care)." },
     { type: "p", text: "For end-of-life care, see what [Medicare's hospice benefit covers](/blogs/guides/end-stage-dementia-hospice#what-medicare-covers-for-hospice)." },
     { type: "h2", text: "Does Medicaid pay for nursing home care?" },
