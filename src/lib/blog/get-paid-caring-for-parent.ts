@@ -1,8 +1,8 @@
 import type { Post } from "./types";
 
-// Quotes 2026 figures: VA pension rates from Dec 1, 2025, the IRS $3,000
-// household-wage threshold, Medicaid limits and the state paid leave list.
-// Recheck every December (next: December 2026).
+// Quotes the 2027 IRS household-wage threshold ($3,100, checked Dec 30, 2026).
+// Still 2026 figures, not yet rechecked for 2027: VA pension rates from Dec 1,
+// 2025, Medicaid limits and the state paid leave list. Recheck every December.
 export const getPaidCaringForParent: Post = {
   slug: "get-paid-caring-for-parent",
   title: "How to Get Paid for Caring for an Elderly Parent: 6 Ways That Work",
@@ -14,6 +14,7 @@ export const getPaidCaringForParent: Post = {
   category: "Costs",
   tags: ["Getting paid", "Medicaid", "Caregiver agreement"],
   publishedAt: "2026-11-02",
+  updatedAt: "2026-12-30",
   cover: {
     file: "get-paid-caring-for-elderly-parent.webp",
     width: 2000,
@@ -29,7 +30,8 @@ export const getPaidCaringForParent: Post = {
     "VA Caregiver Support, AARP",
     "Veteran Directed Care, VA",
     "Veterans Pension Rates, VA",
-    "The Pitfalls of Paying Family Members to Provide Care, Special Needs Alliance",
+    "Personal Care Agreements, Family Caregiver Alliance",
+    "Compensation by Services Agreement (policy 2640.10.20.20), Indiana Family and Social Services Administration",
     "Topic 756, Household Employees, IRS",
     "Medicaid Waiver Tax Exclusion Rules, NATP",
     "Paid Family Leave by State, OnPay",
@@ -150,7 +152,7 @@ export const getPaidCaringForParent: Post = {
     },
     {
       type: "p",
-      text: "The elder-law attorneys at the [Special Needs Alliance](https://specialneedsalliance.org/wp-content/uploads/2024/12/The-Pitfalls-of-Paying-Family-Members-to-Provide-Care.pdf) list the rules that make an agreement hold up:",
+      text: "These steps help an agreement hold up. They draw on the [Family Caregiver Alliance guide](https://www.caregiver.org/resource/personal-care-agreements/), which is reviewed by attorneys, and one state's Medicaid rules, [Indiana's](https://secure.in.gov/fssa/ompp/files/2640.10.20.20COMPENSATION-BY-SERVICES-AGREEMENT-PERSONAL-NEEDS-CONTRACT-PERSONAL-CARE-CONTRACT-OR-OTHER-SIMILAR-AGREEMENTS.pdf):",
     },
     {
       type: "ul",
@@ -160,7 +162,7 @@ export const getPaidCaringForParent: Post = {
         "**Keep the rate reasonable,** at or below [what a professional caregiver earns](/blogs/guides/24-hour-care-at-home#what-24-hour-home-care-costs) locally. (The 2025 national median for a home care worker was $35 an hour, according to CareScout. See our [guide to the cost of in-home care](/blogs/guides/cost-of-in-home-care).)",
         "**Get paid as you go,** not in one lump sum up front.",
         "**Keep a log** of the hours and tasks.",
-        "**Get a letter from the doctor** confirming that your parent needs the help.",
+        "**Keep proof that the care is needed,** such as a care assessment or medical records.",
         "**Have an elder-law attorney review it,** because state rules differ.",
       ],
     },
@@ -170,7 +172,7 @@ export const getPaidCaringForParent: Post = {
     },
     {
       type: "p",
-      text: "**Taxes: the part most families miss.** The pay is taxable income for you. And because your parent usually decides what you do and when, the IRS will often treat you as your parent's **household employee**. In 2026, if your parent pays you $3,000 or more in cash wages, they generally have to withhold and pay Social Security and Medicare taxes ([IRS Topic 756](https://www.irs.gov/taxtopics/tc756)). The IRS exemption for family members covers wages you pay your parent, not wages your parent pays you. A household payroll service can handle the filings for a small monthly fee. Ask a tax professional before the first payment.",
+      text: "**Taxes: the part most families miss.** The pay is taxable income for you. And because your parent usually decides what you do and when, the IRS will often treat you as your parent's **household employee**. In 2027, if your parent pays you $3,100 or more in cash wages, they generally have to withhold and pay Social Security and Medicare taxes ([IRS Topic 756](https://www.irs.gov/taxtopics/tc756)). The IRS exemption for family members covers wages you pay your parent, not wages your parent pays you. A household payroll service can handle the filings for a small monthly fee. Ask a tax professional before the first payment.",
     },
     {
       type: "p",
@@ -265,7 +267,7 @@ export const getPaidCaringForParent: Post = {
         },
         {
           q: "Do I pay taxes on money I get for caring for my parent?",
-          a: "Usually yes. Pay from your parent is taxable income, and your parent may owe household employment taxes once wages reach $3,000 in 2026. Some Medicaid waiver payments are tax-free if you live with your parent. Ask a tax professional.",
+          a: "Usually yes. Pay from your parent is taxable income, and your parent may owe household employment taxes once wages reach $3,100 in 2027. Some Medicaid waiver payments are tax-free if you live with your parent. Ask a tax professional.",
         },
         {
           q: "What is the government assistance for caregivers of elderly parents?",
