@@ -24,6 +24,7 @@ export const payForNursingHome: Post = {
   },
   sources: [
     "CareScout Releases 2025 Cost of Care Survey Results, Genworth / CareScout, 2 March 2026",
+    "CareScout Cost of Care Survey 2025, median cost data tables (PDF)",
     "Skilled nursing facility care, Medicare.gov",
     "Long-term care coverage, Medicare.gov",
     "VA Aid and Attendance benefits and Housebound allowance, US Department of Veterans Affairs",
@@ -32,7 +33,7 @@ export const payForNursingHome: Post = {
     { type: "p", text: "Mom had a fall, three days in the hospital, and now the discharge planner says she needs a nursing home. Someone tells you “Medicare covers it.” Someone else says “only for a while.” Both are partly right, and the difference can cost tens of thousands of dollars." },
     { type: "p", text: "This guide explains what a nursing home costs, exactly what Medicare pays and when it stops, how Medicaid works, and the other ways families cover the bill. It's part of our [complete guide to caring for elderly parents at home](/blogs/guides/caring-for-elderly-parents-at-home) and our series on paying for care, with [how to pay for assisted living](/blogs/guides/how-to-pay-for-assisted-living). If your parent has [late-stage dementia](/blogs/guides/stages-of-dementia#stage-7-severe-dementia-late-stage), long-term nursing home care is often part of the plan." },
     { type: "h2", text: "How much does a nursing home cost?" },
-    { type: "p", text: "According to the CareScout 2025 Cost of Care Survey, the national median for a semi-private room was $315 a day, or $114,975 a year. That's about $9,580 a month. A private room costs more. Prices vary widely by state." },
+    { type: "p", text: "According to the [CareScout 2025 Cost of Care Survey](https://a-us.storyblok.com/f/1018823/x/053cbd4fea/282102.pdf), the national median for a semi-private room was $315 a day, or $114,975 a year. That's about $9,580 a month. A private room costs more. Prices vary widely by state." },
     { type: "h2", text: "Does Medicare pay for nursing home care?" },
     { type: "p", text: "**Only for short-term skilled care, and only after a hospital stay.** Medicare Part A covers care in a skilled nursing facility (SNF) when all of these are true:" },
     {
@@ -43,7 +44,7 @@ export const payForNursingHome: Post = {
         "Their doctor says they need daily skilled nursing or therapy, such as rehab after a hip fracture or stroke.",
       ],
     },
-    { type: "p", text: "For each benefit period in 2027, your parent pays ([Medicare.gov](https://www.medicare.gov/coverage/skilled-nursing-facility-snf-care)):" },
+    { type: "p", text: "For each benefit period in 2027, your parent pays ([Medicare.gov](https://www.medicare.gov/coverage/skilled-nursing-facility-care)):" },
     {
       type: "table",
       head: ["Days in a skilled nursing facility", "What your parent pays (2027)"],
@@ -59,7 +60,7 @@ export const payForNursingHome: Post = {
       type: "ul",
       items: [
         "**“Up to 100 days” isn't guaranteed.** Coverage stops as soon as your parent no longer needs daily skilled care, which is often well before day 100.",
-        "**Medicare never pays for long-term custodial care,** the everyday help with bathing, dressing and eating that most long-term residents need. Medicare.gov is clear that you pay all costs for most long-term care.",
+        "**Medicare never pays for long-term custodial care,** the everyday help with bathing, dressing and eating that most long-term residents need. [Medicare.gov is clear](https://www.medicare.gov/coverage/long-term-care) that you pay all costs for most long-term care.",
       ],
     },
     { type: "p", text: "**Tip:** Ask at the hospital whether your parent is admitted as an inpatient or kept “under observation.” Observation days don't count toward the 3-day stay." },
@@ -85,7 +86,7 @@ export const payForNursingHome: Post = {
     { type: "h3", text: "Long-term care insurance" },
     { type: "p", text: "If your parent has a policy, it may pay a daily amount toward nursing home care. Call the insurer early, check the waiting period, and ask how long benefits last." },
     { type: "h3", text: "Veterans benefits" },
-    { type: "p", text: "Veterans may qualify for care in VA nursing homes (called Community Living Centers) or in community nursing homes the VA contracts with. Wartime veterans and surviving spouses on a VA pension may also qualify for Aid and Attendance, an extra monthly payment." },
+    { type: "p", text: "Veterans may qualify for care in VA nursing homes (called Community Living Centers) or in community nursing homes the VA contracts with. Wartime veterans and surviving spouses on a VA pension may also qualify for [Aid and Attendance](https://www.va.gov/pension/aid-attendance-housebound/), an extra monthly payment." },
     { type: "h3", text: "The home" },
     { type: "p", text: "Selling or renting the house can fund care. Before selling, ask an elder law attorney how it affects Medicaid. In many states the home is protected while a spouse lives there." },
     { type: "h3", text: "Life insurance" },

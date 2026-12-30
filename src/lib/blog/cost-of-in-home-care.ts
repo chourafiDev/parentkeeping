@@ -25,11 +25,12 @@ export const costOfInHomeCare: Post = {
     "Home health services, Medicare.gov",
     "A Caregiver's Journey: Getting Paid to Care for Family, AARP Foundation",
     "Eldercare Locator, ACL",
+    "Veteran Directed Care, US Department of Veterans Affairs",
   ],
   body: [
     {
       type: "p",
-      text: "The national median cost of in-home care for an elderly parent is $35 an hour for a non-medical caregiver, according to CareScout's 2025 Cost of Care Survey. At 44 hours a week, that's about $80,080 a year (CareScout).",
+      text: "The national median cost of in-home care for an elderly parent is $35 an hour for a non-medical caregiver, according to [CareScout's 2025 Cost of Care Survey](https://investor.genworth.com/news-events/press-releases/detail/1054/carescout-releases-2025-cost-of-care-survey-results). At 44 hours a week, that's about $80,080 a year (CareScout).",
     },
     {
       type: "p",
@@ -81,7 +82,7 @@ export const costOfInHomeCare: Post = {
     {
       type: "ul",
       items: [
-        "**Where your parent lives.** Hourly medians in 2025 ranged from $24 in Mississippi to $46 in Wyoming. Look up your state in the CareScout tables.",
+        "**Where your parent lives.** Hourly medians in 2025 ranged from $24 in Mississippi to $46 in Wyoming. Look up your state in the [CareScout tables (PDF)](https://a-us.storyblok.com/f/1018823/x/053cbd4fea/282102.pdf).",
         "**Agency or independent caregiver.** Agencies cost more but handle background checks, payroll, insurance and backup when a caregiver is sick. Hiring directly costs less, but you become the employer.",
         "**Minimum shifts.** Many agencies require 3- or 4-hour minimum visits.",
         "**Nights, weekends and holidays** often carry a higher rate.",
@@ -95,7 +96,7 @@ export const costOfInHomeCare: Post = {
     },
     {
       type: "p",
-      text: "According to Medicare.gov, your parent may qualify if a doctor orders the care, they're homebound, and they need part-time or intermittent skilled nursing or therapy. When they qualify, they pay nothing for covered services, and a home health aide can be covered too, but only alongside that skilled care. Coverage is usually limited to a combined 8 hours a day and 28 hours a week.",
+      text: "According to [Medicare.gov](https://www.medicare.gov/coverage/home-health-services), your parent may qualify if a doctor orders the care, they're homebound, and they need part-time or intermittent skilled nursing or therapy. When they qualify, they pay nothing for covered services, and a home health aide can be covered too, but only alongside that skilled care. Coverage is usually limited to a combined 8 hours a day and 28 hours a week.",
     },
     { type: "p", text: "Medicare doesn't pay for:" },
     {
@@ -118,11 +119,11 @@ export const costOfInHomeCare: Post = {
     },
     {
       type: "p",
-      text: "**2. Medicaid.** For parents with limited income and assets, every state's Medicaid program covers some home and community-based services. Many programs let the person direct their own care and hire a family member as the paid caregiver (AARP Foundation). Eligibility rules differ by state, many programs require a nursing-home level of care, and some have waitlists. Your local Area Agency on Aging can explain your state's options; find it through the Eldercare Locator at 1-800-677-1116. If your parent's savings are over the limit, see how a [Medicaid spend down](/blogs/guides/medicaid-spend-down-look-back) works. Moving is different: see [does Medicaid pay for assisted living](/blogs/guides/how-to-pay-for-assisted-living#does-medicaid-pay-for-assisted-living).",
+      text: "**2. Medicaid.** For parents with limited income and assets, every state's Medicaid program covers some home and community-based services. Many programs let the person direct their own care and hire a family member as the paid caregiver ([AARP Foundation](https://paid4care.aarpfoundation.org/article/caregivers-journey/)). Eligibility rules differ by state, many programs require a nursing-home level of care, and some have waitlists. Your local Area Agency on Aging can explain your state's options; find it through the [Eldercare Locator](https://eldercare.acl.gov/home) at 1-800-677-1116. If your parent's savings are over the limit, see how a [Medicaid spend down](/blogs/guides/medicaid-spend-down-look-back) works. Moving is different: see [does Medicaid pay for assisted living](/blogs/guides/how-to-pay-for-assisted-living#does-medicaid-pay-for-assisted-living).",
     },
     {
       type: "p",
-      text: "**3. Veterans' benefits.** If your parent or their late spouse served, ask the VA about pension benefits for help at home and about Veteran Directed Care, which can pay for home services the veteran directs, including a family caregiver.",
+      text: "**3. Veterans' benefits.** If your parent or their late spouse served, ask the VA about pension benefits for help at home and about [Veteran Directed Care](https://www.va.gov/geriatrics/pages/Veteran-Directed_Care.asp), which can pay for home services the veteran directs, including a family caregiver.",
     },
     {
       type: "p",
