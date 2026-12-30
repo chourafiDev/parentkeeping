@@ -70,7 +70,7 @@ export const inHomeVsAssistedLiving: Post = {
     { type: "h2", text: "Cost: where in-home care and assisted living cross over" },
     {
       type: "p",
-      text: "According to the CareScout 2025 Cost of Care Survey, the national median for a non-medical in-home caregiver is $35 an hour, and assisted living is $6,200 a month.",
+      text: "According to the [CareScout 2025 Cost of Care Survey](https://investor.genworth.com/news-events/press-releases/detail/1054/carescout-releases-2025-cost-of-care-survey-results), the national median for a non-medical in-home caregiver is $35 an hour, and assisted living is $6,200 a month.",
     },
     { type: "p", text: "That means the cost depends on hours:" },
     {
@@ -106,7 +106,7 @@ export const inHomeVsAssistedLiving: Post = {
     { type: "h2", text: "Who pays?" },
     {
       type: "p",
-      text: "**Medicare doesn't pay for long-term custodial care,** the everyday help with bathing, dressing and meals. Medicare.gov is clear: you pay all costs for non-covered services, including most long-term care, whether it happens at home, in assisted living or in a nursing home. Medicare can cover short-term [skilled home health care](/blogs/guides/does-medicare-cover-home-health-care) after an illness or injury, which is a different service.",
+      text: "**Medicare doesn't pay for long-term custodial care,** the everyday help with bathing, dressing and meals. [Medicare.gov is clear](https://www.medicare.gov/coverage/long-term-care): you pay all costs for non-covered services, including most long-term care, whether it happens at home, in assisted living or in a nursing home. Medicare can cover short-term [skilled home health care](/blogs/guides/does-medicare-cover-home-health-care) after an illness or injury, which is a different service.",
     },
     {
       type: "p",

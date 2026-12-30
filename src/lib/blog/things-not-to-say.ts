@@ -17,7 +17,7 @@ export const thingsNotToSay: Post = {
     alt: "Adult daughter listening to her elderly mother over tea at the kitchen table, talking with an aging parent",
     title: "Things not to say to aging parents",
   },
-  sources: [],
+  sources: ["Safe Driving for Older Adults, National Institute on Aging"],
   body: [
     {
       type: "p",
@@ -60,7 +60,7 @@ export const thingsNotToSay: Post = {
     { type: "p", text: "**Say instead:** “I'm worried about driving after dark. Would you be willing to talk to Dr. Patel about it with me?”" },
     {
       type: "p",
-      text: "A doctor or a formal driving assessment carries more weight than a son or daughter, and keeps you from being the villain. Have a ride plan ready before the conversation, so “no driving” doesn't mean “no going anywhere”.",
+      text: "A doctor or a formal driving assessment carries more weight than a son or daughter, and keeps you from being the villain. The National Institute on Aging explains [who can test an older adult's driving skills](https://www.nia.nih.gov/health/safety/safe-driving-older-adults). Have a ride plan ready before the conversation, so “no driving” doesn't mean “no going anywhere”.",
     },
     { type: "h2", text: "6. “I don't have time for this.”" },
     {

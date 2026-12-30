@@ -83,7 +83,7 @@ export const parentRefusesHelp: Post = {
       items: [
         "**Emergency:** If your parent is in immediate danger, call 911. If they don't answer the door and you're worried, ask the police for a welfare check.",
         "**Possible confusion:** Ask their doctor for a cognitive assessment. Sudden confusion can also be a treatable medical problem, like an infection.",
-        "**Serious self-neglect:** If your parent isn't eating, taking critical medicine, or living in unsafe conditions, contact Adult Protective Services (APS) in their state. APS can assess the situation and connect them to services, though, as the Administration for Community Living notes, the older person has the right to refuse services offered by APS.",
+        "**Serious self-neglect:** If your parent isn't eating, taking critical medicine, or living in unsafe conditions, contact [Adult Protective Services (APS)](https://apstarc.acl.gov/home) in their state. APS can assess the situation and connect them to services, though, as the Administration for Community Living notes, the older person has the right to refuse services offered by APS.",
         "**Last resort:** If your parent can no longer make decisions and has no power of attorney, a court can appoint a guardian. It's slow, expensive and takes away rights, so talk to an elder law attorney and treat it as the final option.",
       ],
     },

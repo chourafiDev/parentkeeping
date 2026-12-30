@@ -14,6 +14,7 @@ export const powerOfAttorney: Post = {
   category: "Legal",
   tags: ["Power of attorney", "Legal papers", "Dementia"],
   publishedAt: "2026-12-09",
+  updatedAt: "2026-12-30",
   cover: {
     file: "power-of-attorney-for-elderly-parent.webp",
     width: 2000,
@@ -25,6 +26,7 @@ export const powerOfAttorney: Post = {
     "Getting Your Affairs in Order, National Institute on Aging",
     "Advance Directives, National Cancer Institute",
     "Representative Payee FAQs, Social Security Administration",
+    "Fiduciary Program, US Department of Veterans Affairs",
     "Managing Someone Else's Money, CFPB",
     "How much do elder law attorneys charge, Elder Needs Law",
   ],
@@ -59,7 +61,7 @@ export const powerOfAttorney: Post = {
     },
     {
       type: "p",
-      text: "The word that matters most is **durable**. The National Institute on Aging explains that a durable power of attorney names someone to act on your parent's behalf for legal tasks and stays in place if they become unable to make their own decisions (NIA). A health care power of attorney names someone to make medical decisions when your parent can't (National Cancer Institute). Many families also sign a living will (what treatment your parent wants) and a HIPAA authorization (so doctors can talk with you) at the same time.",
+      text: "The word that matters most is **durable**. A durable power of attorney stays in place if your parent becomes unable to make their own decisions. The [National Institute on Aging](https://www.nia.nih.gov/health/advance-care-planning/getting-your-affairs-order-checklist-documents-prepare-future) explains that one for finances names someone to make financial decisions when your parent can't. A health care power of attorney names someone to make medical decisions when your parent can't ([National Cancer Institute](https://www.cancer.gov/about-cancer/managing-care/advance-directives)). Many families also sign a living will (what treatment your parent wants) and a HIPAA authorization (so doctors can talk with you) at the same time.",
     },
 
     { type: "h2", text: "How to get power of attorney for an elderly parent" },
@@ -78,7 +80,7 @@ export const powerOfAttorney: Post = {
     { type: "h2", text: "What does it cost?" },
     {
       type: "p",
-      text: "Costs vary by state and by how complex your parent's affairs are. Free statutory forms exist in many states, and legal aid programs help low-income older adults. Many elder-law attorneys charge a flat fee for a package of planning documents; hourly rates commonly run from about $100 to $500 (Elder Needs Law). A guardianship case later, without these documents, usually costs far more.",
+      text: "Costs vary by state and by how complex your parent's affairs are. Free statutory forms exist in many states, and legal aid programs help low-income older adults. Many elder-law attorneys charge a flat fee for a package of planning documents; hourly rates vary widely. One Florida firm says most elder law practices there charge $100 to $500 an hour ([Elder Needs Law](https://www.elderneedslaw.com/blog/how-much-do-elder-law-attorneys-charge-and-why-its-worth-it)). A guardianship case later, without these documents, usually costs far more.",
     },
     {
       type: "p",
@@ -89,8 +91,8 @@ export const powerOfAttorney: Post = {
     {
       type: "ul",
       items: [
-        "**Social Security.** Social Security doesn't accept a power of attorney for managing benefits. If your parent can't manage their benefits, you have to apply to be their representative payee, even if you already hold a power of attorney (Social Security Administration).",
-        "**VA benefits.** The VA has its own fiduciary program for veterans who can't manage their benefits.",
+        "**Social Security.** Social Security doesn't accept a power of attorney for managing benefits. If your parent can't manage their benefits, you have to apply to be their representative payee, even if you already hold a power of attorney ([Social Security Administration](https://www.ssa.gov/payee/faqrep.htm)).",
+        "**VA benefits.** The VA has its own [fiduciary program](https://www.benefits.va.gov/fiduciary/) for veterans who can't manage their benefits.",
         "**Decisions after death.** A power of attorney ends when your parent dies. The will and the executor take over.",
         "**Overriding your parent.** While your parent still has capacity, they make their own decisions, and they can change or cancel the power of attorney.",
       ],
@@ -99,7 +101,7 @@ export const powerOfAttorney: Post = {
     { type: "h2", text: "Your duties as the agent" },
     {
       type: "p",
-      text: "An agent is a fiduciary: you must act in your parent's best interest, not your own. The Consumer Financial Protection Bureau's free guide, “Managing Someone Else's Money: Help for Agents Under a Power of Attorney”, sets out the rules (CFPB). In short:",
+      text: "An agent is a fiduciary: you must act in your parent's best interest, not your own. The Consumer Financial Protection Bureau's free guide, “Managing Someone Else's Money: Help for Agents Under a Power of Attorney”, sets out the rules ([CFPB](https://www.consumerfinance.gov/consumer-tools/managing-someone-elses-money/)). In short:",
     },
     {
       type: "ul",

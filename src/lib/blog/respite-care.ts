@@ -76,7 +76,7 @@ export const respiteCare: Post = {
     { type: "h2", text: "How much does respite care cost?" },
     {
       type: "p",
-      text: "Costs depend on the type and where you live. These are the 2025 US national medians from the CareScout Cost of Care Survey:",
+      text: "Costs depend on the type and where you live. These are the 2025 US national medians from the [CareScout Cost of Care Survey](https://investor.genworth.com/news-events/press-releases/detail/1054/carescout-releases-2025-cost-of-care-survey-results):",
     },
     {
       type: "table",
@@ -95,11 +95,11 @@ export const respiteCare: Post = {
     { type: "h3", text: "Does Medicare pay for respite care?" },
     {
       type: "p",
-      text: "**In hospice.** Medicare covers short inpatient respite stays for people in hospice when the hospice team arranges it. A stay can last up to 5 consecutive days. Your parent may pay 5% of the Medicare-approved amount, and that copay can't exceed the inpatient deductible.",
+      text: "**In hospice.** Medicare covers short inpatient respite stays for people in hospice when the hospice team arranges it. A stay can last up to 5 consecutive days ([CMS](https://www.cms.gov/medicare/payment/fee-for-service-providers/hospice)). Your parent may pay 5% of the Medicare-approved amount, and that copay can't exceed the inpatient deductible ([Medicare.gov](https://www.medicare.gov/coverage/hospice-care)).",
     },
     {
       type: "p",
-      text: "**For dementia, through GUIDE.** If your parent has dementia and Original Medicare, and doesn't live in a nursing home, ask their doctor about Medicare's GUIDE program. Through a participating GUIDE provider, it can cover up to $2,500 a year of respite care (CMS).",
+      text: "**For dementia, through GUIDE.** If your parent has dementia and Original Medicare, and doesn't live in a nursing home, ask their doctor about Medicare's GUIDE program. Through a participating GUIDE provider, it can cover up to $2,500 a year of respite care ([CMS](https://www.cms.gov/priorities/innovation/innovation-models/guide)).",
     },
     {
       type: "p",
@@ -113,12 +113,12 @@ export const respiteCare: Post = {
     { type: "h3", text: "Veterans benefits" },
     {
       type: "p",
-      text: "If your parent is a veteran, the VA offers two kinds of respite: home respite and nursing home respite. Enrolled veterans can get it if they meet the clinical need and it's available locally, and a copay may apply. Primary family caregivers in the VA's comprehensive family caregiver program get at least 30 days of respite a year.",
+      text: "If your parent is a veteran, the [VA offers two kinds of respite](https://www.va.gov/geriatrics/pages/Respite_Care.asp): home respite and nursing home respite. Enrolled veterans can get it if they meet the clinical need and it's available locally, and a copay may apply. Primary family caregivers in the VA's comprehensive family caregiver program get at least 30 days of respite a year ([VA Caregiver Support](https://www.caregiver.va.gov/support/support_benefits.asp)).",
     },
     { type: "h3", text: "Local programs" },
     {
       type: "p",
-      text: "The National Family Caregiver Support Program gives every state funding for respite care, training and support groups, run through your local Area Agency on Aging. Find yours through the Eldercare Locator: call or text 800-677-1116 (Monday to Friday, 8 a.m. to 9 p.m. ET).",
+      text: "The National Family Caregiver Support Program gives every state funding for respite care, training and support groups, run through your local Area Agency on Aging. Find yours through the [Eldercare Locator](https://eldercare.acl.gov/home): call or text 800-677-1116 (Monday to Friday, 8 a.m. to 9 p.m. ET).",
     },
     { type: "h3", text: "Long-term care insurance" },
     {
@@ -131,7 +131,7 @@ export const respiteCare: Post = {
       type: "ol",
       items: [
         "**Call your Area Agency on Aging.** Use the Eldercare Locator (800-677-1116). They know local respite programs, adult day centers and funding.",
-        "**Search the ARCH National Respite Locator.** ARCH is a national respite network funded by the federal Administration for Community Living.",
+        "**Search the [ARCH National Respite Locator](https://archrespite.org/caregiver-resources/respitelocator/).** ARCH is a national respite network funded by the federal Administration for Community Living.",
         "**Ask your parent's doctor or hospital social worker.** They often know which agencies are reliable.",
         "**Check condition-specific groups.** If your parent has dementia, local Alzheimer's organizations often run respite programs and [dementia caregiver support](/blogs/guides/dementia-caregiver-tips).",
         "**Ask your own circle.** A sibling taking one Saturday a month is respite too. Put it on the calendar.",

@@ -29,7 +29,7 @@ export const homeSafetyChecklist: Post = {
     { type: "p", text: "Most falls at home don't happen on a ladder. They happen on the way to the bathroom at night, on a loose rug, or on the last stair. The good news: many of the fixes are free, and most of the rest are cheap." },
     { type: "p", text: "This room-by-room home safety checklist helps you walk through your parent's home, spot the hazards, and fix them in order. It's part of our [complete guide to caring for elderly parents at home](/blogs/guides/caring-for-elderly-parents-at-home)." },
     { type: "h2", text: "Why home safety matters" },
-    { type: "p", text: "Falls are the biggest risk. According to the CDC, more than one in four older adults falls each year, but less than half tell their doctor. Falling once doubles the chance of falling again, and falls cause most hip fractures." },
+    { type: "p", text: "Falls are the biggest risk. According to the [CDC](https://www.cdc.gov/falls/data-research/facts-stats/index.html), more than one in four older adults falls each year, but less than half tell their doctor. Falling once doubles the chance of falling again, and falls cause most hip fractures." },
     { type: "p", text: "The CDC names the usual home hazards plainly: broken or uneven steps, and throw rugs or clutter people trip over. Those are exactly what a careful walk-through finds." },
     { type: "h2", text: "How to use this checklist" },
     { type: "p", text: "Walk through the home with your parent, not around them. Ask them to show you how they get in and out of the shower, up the stairs and into bed. Watch where they reach for support: that's where a grab bar or rail belongs. Tick each item, then fix the free ones the same day." },
@@ -143,7 +143,7 @@ export const homeSafetyChecklist: Post = {
       items: [
         "**Medicaid.** Many states pay for some home modifications through Medicaid home and community-based services waivers. Rules vary by state.",
         "**Your local Area Agency on Aging.** Many run or know of home repair and modification programs for older adults. Find yours through the Eldercare Locator: 800-677-1116.",
-        "**Veterans benefits.** The VA's Home Improvements and Structural Alterations (HISA) benefit helps eligible veterans pay for medically necessary changes to their home. A VA doctor must prescribe it.",
+        "**Veterans benefits.** The VA's [Home Improvements and Structural Alterations (HISA) benefit](https://www.prosthetics.va.gov/psas/HISA2.asp) helps eligible veterans pay for medically necessary changes to their home. A VA doctor must prescribe it.",
         "**Long-term care insurance.** Some policies cover home modifications. Check the benefits section.",
       ],
     },
@@ -167,7 +167,7 @@ export const homeSafetyChecklist: Post = {
         },
         {
           q: "Is there an official checklist I can print?",
-          a: "Yes. The CDC's Check for Safety brochure is a free printable fall-prevention checklist.",
+          a: "Yes. The CDC's [Check for Safety brochure (PDF)](https://www.cdc.gov/steadi/pdf/steadi-brochure-checkforsafety-508.pdf) is a free printable fall-prevention checklist.",
         },
       ],
     },
