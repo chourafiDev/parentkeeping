@@ -205,7 +205,7 @@ export const caringForParentsAtHome: Post = {
         },
         {
           q: "What is the hardest part of caring for elderly parents?",
-          a: "For many families, it's doing it alone. 43% of family caregivers say their siblings give no help. Sharing specific jobs early makes the biggest difference.",
+          a: "For many families, it's doing it alone. In one survey of more than 3,300 family caregivers, 43% said their siblings gave no help. Sharing specific jobs early makes the biggest difference.",
         },
         {
           q: "What documents do I need when caring for an elderly parent?",

@@ -6,7 +6,7 @@ export const medicareHomeHealth: Post = {
   slug: "does-medicare-cover-home-health-care",
   title: "Does Medicare Cover Home Health Care? What's Covered, Who Qualifies and What It Won't Pay For",
   seo: {
-    title: "Does Medicare Cover Home Health Care? (2026 Guide)",
+    title: "Does Medicare Cover Home Health Care? (2027 Guide)",
     description:
       "Medicare pays 100% for part-time skilled home health care if your parent is homebound. See who qualifies, the 28-hour weekly limit, and what Medicare won't cover, like 24-hour or personal care.",
   },

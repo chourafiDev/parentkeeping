@@ -1,6 +1,6 @@
 import type { Post } from "./types";
 
-// Quotes AARP/NAC "Caregiving in the U.S. 2025" and 2026 respite figures (VA 30 days,
+// Quotes AARP/NAC "Caregiving in the U.S. 2025" and 2026 respite figures (VA caregiver program 30 days,
 // GUIDE $2,500). Recheck when AARP publishes its next survey.
 export const caregiverBurnout: Post = {
   slug: "caregiver-burnout",
@@ -13,6 +13,7 @@ export const caregiverBurnout: Post = {
   category: "You",
   tags: ["Burnout", "Respite care", "Sharing the work"],
   publishedAt: "2026-12-07",
+  updatedAt: "2026-12-30",
   cover: {
     file: "caregiver-burnout-signs-symptoms-recovery.webp",
     width: 2000,
@@ -25,6 +26,8 @@ export const caregiverBurnout: Post = {
     "Caregiving in the U.S. 2025, AARP and NAC",
     "When siblings become caregivers, Knowable Magazine",
     "National Respite Locator, ARCH",
+    "Respite Care, US Department of Veterans Affairs",
+    "VA Caregiver Support Program benefits, US Department of Veterans Affairs",
     "9 Steps to Respite Care for Dementia Caregivers, ARCH",
     "GUIDE Model, CMS",
   ],
@@ -155,7 +158,7 @@ export const caregiverBurnout: Post = {
     { type: "h3", text: "5. Book real time off" },
     {
       type: "p",
-      text: "[Respite care](/blogs/guides/respite-care) means someone else takes over for a few hours, a day or a week. Your local Area Agency on Aging knows what's available and how to pay for it; find it through the Eldercare Locator at 1-800-677-1116. The ARCH National Respite Locator lists respite programs by state. If your parent is a veteran, the VA offers eligible veterans up to 30 days of respite care a year (ARCH). If your parent has dementia and Original Medicare, ask their doctor about the GUIDE program, which can cover up to $2,500 a year of respite (CMS).",
+      text: "[Respite care](/blogs/guides/respite-care) means someone else takes over for a few hours, a day or a week. Your local Area Agency on Aging knows what's available and how to pay for it; find it through the Eldercare Locator at 1-800-677-1116. The ARCH National Respite Locator lists respite programs by state. If your parent is a veteran enrolled in VA health care, the VA may cover respite at home or in a nursing home if they meet the clinical need and it's available locally ([VA](https://www.va.gov/geriatrics/pages/Respite_Care.asp)). Primary family caregivers in the VA's comprehensive family caregiver program get at least 30 days of respite a year ([VA Caregiver Support](https://www.caregiver.va.gov/support/support_benefits.asp)). If your parent has dementia and Original Medicare, ask their doctor about the GUIDE program, which can cover up to $2,500 a year of respite (CMS).",
     },
     { type: "h3", text: "6. Protect three basics" },
     {
