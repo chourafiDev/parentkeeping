@@ -1,13 +1,14 @@
 import type { Post } from "./types";
 
-// Quotes the 2027 IRS household-wage threshold ($3,100, checked Dec 30, 2026).
-// Still 2026 figures, not yet rechecked for 2027: VA pension rates from Dec 1,
-// 2025, Medicaid limits and the state paid leave list. Recheck every December.
+// Checked Dec 30, 2026: the IRS household-wage threshold ($3,100 for 2027), VA
+// pension rates from Dec 1, 2026, the 2027 Medicaid income limit (300% of the
+// $1,029 SSI rate) and the paid leave states. The structured family caregiving
+// states and daily rates are from July 2026. Recheck every December.
 export const getPaidCaringForParent: Post = {
   slug: "get-paid-caring-for-parent",
   title: "How to Get Paid for Caring for an Elderly Parent: 6 Ways That Work",
   seo: {
-    title: "How to Get Paid for Caring for an Elderly Parent (2026)",
+    title: "How to Get Paid for Caring for an Elderly Parent (2027)",
     description:
       "Six real ways to get paid for caring for an elderly parent: Medicaid, VA, paid leave, insurance and a family care agreement. What each pays, and the catch.",
   },
@@ -27,7 +28,7 @@ export const getPaidCaringForParent: Post = {
     "Medicaid's Home Care Support for Family Caregivers in 2025, KFF",
     "Waiting Lists for Medicaid HCBS 2016 to 2024, KFF",
     "Structured Family Caregiving, Medicaid Planning Assistance",
-    "VA Caregiver Support, AARP",
+    "Program of Comprehensive Assistance for Family Caregivers, VA",
     "Veteran Directed Care, VA",
     "Veterans Pension Rates, VA",
     "Personal Care Agreements, Family Caregiver Alliance",
@@ -93,7 +94,7 @@ export const getPaidCaringForParent: Post = {
       type: "ul",
       items: [
         "**Medical need:** usually a “nursing home level of care”, meaning they need hands-on help with daily activities like bathing, dressing or getting around.",
-        "**Money:** low income and savings. In many states the 2026 limits are around $2,982 a month in income and $2,000 in countable assets for a single person, though rules and exceptions vary by state ([Medicaid Planning Assistance](https://www.medicaidplanningassistance.org/structured-family-caregiving/)).",
+        "**Money:** low income and savings. In many states the 2027 limits are around $3,087 a month in income and $2,000 in countable assets for a single person, though rules and exceptions vary by state ([Medicaid Planning Assistance](https://www.medicaidplanningassistance.org/medicaid-eligibility-2027-projections/)).",
       ],
     },
     {
@@ -112,7 +113,7 @@ export const getPaidCaringForParent: Post = {
     { type: "h2", text: "2. Structured family caregiving" },
     {
       type: "p",
-      text: "Some states pay a daily stipend to a family member who lives with a parent on Medicaid and provides their daily care. In 2026 the program runs in 11 states: Connecticut, Georgia, Indiana, Louisiana, Massachusetts, Missouri, Nevada, North Carolina, Ohio, Rhode Island and South Dakota, with a similar program in North Dakota.",
+      text: "Some states pay a daily stipend to a family member who lives with a parent on Medicaid and provides their daily care. In 2026, Medicaid Planning Assistance listed 11 states with the program: Connecticut, Georgia, Indiana, Louisiana, Massachusetts, Missouri, Nevada, North Carolina, Ohio, Rhode Island and South Dakota, with a similar program in North Dakota.",
     },
     {
       type: "p",
@@ -131,9 +132,9 @@ export const getPaidCaringForParent: Post = {
     {
       type: "ul",
       items: [
-        "**Program of Comprehensive Assistance for Family Caregivers (PCAFC).** A monthly stipend paid directly to the family caregiver, plus training, respite and, for uninsured caregivers, health coverage. The veteran needs a service-connected disability rating of 70% or higher and must need at least six months of continuous in-person care. The caregiver must be 18 or older and live with the veteran ([AARP](https://www.aarp.org/veterans/va-caregiver-support-benefits/)).",
+        "**Program of Comprehensive Assistance for Family Caregivers (PCAFC).** A monthly stipend paid directly to the family caregiver, plus training, respite and, for uninsured caregivers, health coverage. The veteran needs a service-connected disability rating of 70% or higher and must need at least six months of continuous in-person care. The caregiver must be 18 or older. A son or daughter doesn't have to live with the veteran; someone who isn't family does, or must be willing to ([VA](https://www.va.gov/family-and-caregiver-benefits/health-and-disability/comprehensive-assistance-for-family-caregivers/)).",
         "**Veteran Directed Care.** The veteran gets a budget for help at home and hires their own workers, which can include a family member. It's available for veterans of any age who need help with daily activities, but not every VA location offers it ([VA](https://www.va.gov/geriatrics/pages/veteran-directed_care.asp)).",
-        "**Aid and Attendance pension.** An extra monthly pension for wartime veterans and surviving spouses with limited income who need help with daily activities. From December 1, 2025, the maximum is $29,093 a year for a veteran with no dependents and $34,488 with one dependent ([VA pension rates](https://www.va.gov/pension/veterans-pension-rates/)). The money goes to your parent, who can use it toward care, including paying you under a written agreement (see route 4).",
+        "**Aid and Attendance pension.** An extra monthly pension for wartime veterans and surviving spouses with limited income who need help with daily activities. From December 1, 2026, the maximum is $30,141 a year for a veteran with no dependents and $35,730 with one dependent ([VA pension rates](https://www.va.gov/pension/veterans-pension-rates/)). The money goes to your parent, who can use it toward care, including paying you under a written agreement (see route 4).",
       ],
     },
 
@@ -192,7 +193,7 @@ export const getPaidCaringForParent: Post = {
     },
     {
       type: "p",
-      text: "**State paid family leave.** In 2026, 12 states and Washington, D.C. pay benefits to workers caring for a family member with a serious health condition: California, Colorado, Connecticut, Delaware, Maine, Massachusetts, Minnesota, New Jersey, New York, Oregon, Rhode Island and Washington. Maryland's program starts paying benefits in 2028 ([OnPay, September 2026](https://onpay.com/insights/paid-family-leave-by-state/)). Benefits replace part of your wages for several weeks a year.",
+      text: "**State paid family leave.** Going into 2027, 12 states and Washington, D.C. pay benefits to workers caring for a family member with a serious health condition: California, Colorado, Connecticut, Delaware, Maine, Massachusetts, Minnesota, New Jersey, New York, Oregon, Rhode Island and Washington ([OnPay, September 2026](https://onpay.com/insights/paid-family-leave-by-state/)). Two more start paying benefits in 2028: [Maryland](https://paidleave.maryland.gov/) in January and [Virginia](https://www.vec.virginia.gov/pfml) in December. Benefits replace part of your wages for several weeks a year.",
     },
     {
       type: "p",
