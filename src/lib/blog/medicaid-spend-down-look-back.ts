@@ -56,7 +56,7 @@ export const medicaidSpendDown: Post = {
         "**Buy needed items.** Hearing aids, glasses, dental work, a wheelchair, a mobility scooter, clothing.",
         "**Replace the car** with a reliable one, if it's needed for your parent's transport.",
         "**Prepay funeral costs** with an irrevocable funeral trust.",
-        "**Pay family caregivers, properly.** A relative can be paid for care at a fair rate, but only with a written agreement signed before the care is given. Without one, Medicaid may treat those payments as gifts. Our [Caregiver Agreement Template](/products/caregiver-agreement-template) is built for exactly this, and our guide to [getting paid for caring for a parent](/blogs/guides/get-paid-caring-for-parent) explains how it works.",
+        "**Pay family caregivers, properly.** A relative can be paid for care at a fair rate, but only with a written agreement signed before the care is given. Without one, Medicaid may treat those payments as gifts. Our [Caregiver Agreement Template](/products/caregiver-agreement-template) is built for exactly this, and our guide to [getting paid for caring for a parent](/blogs/guides/get-paid-caring-for-parent) explains how it works. You can also read a [sample caregiver contract](/pages/sample-caregiver-agreement) for free.",
       ],
     },
     { type: "p", text: "Keep every receipt. Medicaid will ask where the money went. If you pay some of the bills yourself, you may be able to [claim your parent as a dependent](/blogs/guides/claim-parent-as-dependent)." },

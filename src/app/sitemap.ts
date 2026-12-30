@@ -3,6 +3,7 @@ import { BLOG_PATH, POSTS, postPath } from "@/lib/blog";
 import { QUIZ_PATH } from "@/lib/burnout-quiz";
 import { BUMP_SLUG, PRODUCT_PATHS } from "@/lib/catalog";
 import { LEAD_MAGNETS } from "@/lib/lead-magnets";
+import { SAMPLE_PATH } from "@/lib/sample-agreement";
 import { siteUrl } from "@/lib/site-url";
 import { db } from "@/server/db";
 import { productFiles, products } from "@/server/db/schema";
@@ -31,6 +32,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 		...live.filter((p): p is string => !!p),
 		...Object.values(LEAD_MAGNETS).map((m) => m.path),
 		QUIZ_PATH,
+		SAMPLE_PATH,
 		BLOG_PATH,
 		"/pages/about",
 		"/pages/contact",

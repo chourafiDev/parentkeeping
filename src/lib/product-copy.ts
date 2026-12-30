@@ -363,6 +363,7 @@ export const PRODUCT_COPY: Record<string, ProductCopy> = {
       {
         q: "Is this a sample caregiver agreement I can copy for free?",
         a: "Free samples exist. This template adds the time log, the sibling and backup-care sections, and a guide for the family conversation.",
+        link: { label: "Read our free sample caregiver agreement", href: "/pages/sample-caregiver-agreement" },
       },
     ],
     legal: [{ text: AGREEMENT_LEGAL_LINE }],

@@ -142,7 +142,7 @@ export const getPaidCaringForParent: Post = {
     },
     {
       type: "p",
-      text: "The written version is called a **personal care agreement** or **caregiver agreement**. It says what care you give, how many hours, and what you're paid.",
+      text: "The written version is called a **personal care agreement** or **caregiver agreement**. It says what care you give, how many hours, and what you're paid. To see how one reads, look at our [free sample caregiver agreement](/pages/sample-caregiver-agreement).",
     },
     {
       type: "p",
