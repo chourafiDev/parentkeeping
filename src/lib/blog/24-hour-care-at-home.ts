@@ -1,7 +1,7 @@
 import type { Post } from "./types";
 
-// Quotes CareScout 2025 medians, VA pension rates from Dec 1, 2025, the IRS
-// $3,000 household-wage threshold for 2026 and KFF's 2024 waiting lists.
+// Quotes CareScout 2025 medians, VA pension rates from Dec 1, 2026, the IRS
+// $3,100 household-wage threshold for 2027 and KFF's 2024 waiting lists.
 // Recheck every December (next: December 2027).
 export const twentyFourHourCare: Post = {
   slug: "24-hour-care-at-home",
@@ -14,6 +14,7 @@ export const twentyFourHourCare: Post = {
   category: "Costs",
   tags: ["24-hour care", "Live-in care", "Home care costs"],
   publishedAt: "2026-12-08",
+  updatedAt: "2026-12-30",
   cover: {
     file: "24-hour-home-care-elderly-parent.webp",
     width: 2000,
@@ -134,7 +135,7 @@ export const twentyFourHourCare: Post = {
       type: "ul",
       items: [
         "**Medicaid.** For parents with low income and savings who need a nursing-home level of care, every state's Medicaid program covers some home care, and many let the family choose and even hire a relative. Few programs cover a full 24 hours a day, and many have waiting lists: more than 710,000 people were waiting in 2024, for an average of 40 months (KFF). Apply early.",
-        "**Veterans' benefits.** The VA's Aid and Attendance pension adds up to $29,093 a year for a veteran with no dependents, or $34,488 with one dependent, from December 1, 2025 (VA). Veteran Directed Care gives some veterans a budget to hire their own helpers, including family.",
+        "**Veterans' benefits.** From December 1, 2026, the VA's Aid and Attendance pension pays up to $30,141 a year for a veteran with no dependents, or $35,730 with one dependent. The VA subtracts your parent's countable income from that maximum ([VA](https://www.va.gov/pension/veterans-pension-rates/)). Veteran Directed Care gives some veterans a budget to hire their own helpers, including family.",
         "**Long-term care insurance.** Check the daily benefit, the waiting period and whether it pays for home care.",
         "**Your parent's own money,** including savings, pensions and sometimes home equity.",
         "**Family time.** Every shift a family member covers is a shift nobody pays for. If one family member covers many hours and your parent wants to pay them, put it in a written caregiver agreement first. Our [guide to getting paid for caring for an elderly parent](/blogs/guides/get-paid-caring-for-parent) explains how.",
@@ -147,7 +148,7 @@ export const twentyFourHourCare: Post = {
       items: [
         "**Get an assessment.** Ask your parent's doctor what level of care they need, day and night. A geriatric care manager or the local Area Agency on Aging (Eldercare Locator: 1-800-677-1116) can help too.",
         "**Choose the model:** shift care if there are real night-time needs, live-in if your parent mostly sleeps through, or a mix with family.",
-        "**Choose agency or private hire.** Agencies cost more but handle background checks, payroll, insurance and replacements when a caregiver is sick. Hiring directly costs less, but your parent becomes the employer. In 2026, a household that pays a worker $3,000 or more in cash wages generally owes Social Security and Medicare taxes (IRS).",
+        "**Choose agency or private hire.** Agencies cost more but handle background checks, payroll, insurance and replacements when a caregiver is sick. Hiring directly costs less, but your parent becomes the employer. In 2027, a household that pays a worker $3,100 or more in cash wages generally owes Social Security and Medicare taxes ([IRS](https://www.irs.gov/taxtopics/tc756)).",
         "**Write one care plan everyone uses:** medications, routines, mobility, what to do in an emergency, and who to call. Shift changes are where things get missed, so a shared log helps.",
         "**Build the schedule** for every hour of the week, including who covers when a caregiver cancels.",
         "**Split the cost and the work fairly** between siblings, and write the split down. Revisit it every few months.",
