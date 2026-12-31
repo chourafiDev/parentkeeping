@@ -261,7 +261,7 @@ export const questionsToAskParents: Post = {
     { type: "h2", text: "What to do with the answers" },
     {
       type: "p",
-      text: "Put everything in one place, and tell at least one other person where it is. The National Institute on Aging suggests [reviewing the plans at least once a year](https://www.nia.nih.gov/health/advance-care-planning/getting-your-affairs-order-checklist-documents-prepare-future) and after any big change, such as a move or a new diagnosis. Pick a date you'll remember, like your parent's birthday.",
+      text: "Put everything in one place, and tell at least one other person where it is. Our guide to [making a medical binder for your parent](/blogs/guides/how-to-make-a-medical-binder) shows what goes in each section. The National Institute on Aging suggests [reviewing the plans at least once a year](https://www.nia.nih.gov/health/advance-care-planning/getting-your-affairs-order-checklist-documents-prepare-future) and after any big change, such as a move or a new diagnosis. Pick a date you'll remember, like your parent's birthday.",
     },
 
     {

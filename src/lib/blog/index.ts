@@ -8,6 +8,7 @@ import { costOfInHomeCare } from "./cost-of-in-home-care";
 import { dementiaDistraction } from "./dementia-distraction";
 import { getPaidCaringForParent } from "./get-paid-caring-for-parent";
 import { questionsToAskParents } from "./questions-to-ask-aging-parents";
+import { medicalBinderGuide } from "./how-to-make-a-medical-binder";
 import { medicareHomeHealth } from "./does-medicare-cover-home-health-care";
 import { claimParentAsDependent } from "./claim-parent-as-dependent";
 import { utiInElderly } from "./uti-in-elderly";
@@ -40,7 +41,7 @@ export const BLOG = {
 };
 
 /** The pillar guide first, then newest first; on a tie, this order. */
-export const POSTS: Post[] = [caringForParentsAtHome, questionsToAskParents, medicareHomeHealth, claimParentAsDependent, utiInElderly, endStageDementiaHospice, stagesOfDementia, payForNursingHome, medicaidSpendDown, payForAssistedLiving, dementiaCaregiverTips, parentRefusesHelp, homeSafetyChecklist, inHomeVsAssistedLiving, respiteCare, signsParentNeedsHelp, powerOfAttorney, twentyFourHourCare, caregiverBurnout, getPaidCaringForParent, manageMultipleMedications, dementiaDistraction, costOfInHomeCare, thingsNotToSay].sort(
+export const POSTS: Post[] = [caringForParentsAtHome, medicalBinderGuide, questionsToAskParents, medicareHomeHealth, claimParentAsDependent, utiInElderly, endStageDementiaHospice, stagesOfDementia, payForNursingHome, medicaidSpendDown, payForAssistedLiving, dementiaCaregiverTips, parentRefusesHelp, homeSafetyChecklist, inHomeVsAssistedLiving, respiteCare, signsParentNeedsHelp, powerOfAttorney, twentyFourHourCare, caregiverBurnout, getPaidCaringForParent, manageMultipleMedications, dementiaDistraction, costOfInHomeCare, thingsNotToSay].sort(
   (a, b) => Number(!!b.pillar) - Number(!!a.pillar) || b.publishedAt.localeCompare(a.publishedAt),
 );
 

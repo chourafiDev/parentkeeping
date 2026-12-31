@@ -106,7 +106,7 @@ export const manageMultipleMedications: Post = {
       items: [
         "One person owns the master list. Everyone else can read it.",
         "Name who handles refills, who does the weekly organizer and who goes to appointments.",
-        "Keep the list where anyone can find it: in a binder at your parent's home, in their wallet, and in a shared sheet.",
+        "Keep the list where anyone can find it: in a binder at your parent's home, in their wallet, and in a shared sheet. Here's [how to make a medical binder](/blogs/guides/how-to-make-a-medical-binder).",
       ],
     },
     { type: "h2", text: "When to call the doctor or pharmacist" },

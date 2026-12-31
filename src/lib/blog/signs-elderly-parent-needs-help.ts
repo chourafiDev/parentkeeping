@@ -176,7 +176,7 @@ export const signsParentNeedsHelp: Post = {
         "**Write down what you saw.** Note each sign and the date. Specifics help when you talk to your parent, your siblings and the doctor.",
         "**Talk to your siblings before you talk to your parent.** Agree on what you saw and who does what, so your parent doesn't hear three different plans.",
         "**Book a doctor visit and go along.** Many signs above, from confusion to falls, have medical causes that can be treated.",
-        "**Get the paperwork in one place.** Medications, doctors, insurance, and legal documents. Our [Medical Binder](/products/medical-binder) puts all of it in one organized binder, so whoever is helping can find it fast.",
+        "**Get the paperwork in one place.** Medications, doctors, insurance, and legal documents. You can [put a binder together yourself](/blogs/guides/how-to-make-a-medical-binder) in a weekend, or use our [Medical Binder](/products/medical-binder), which has the pages ready to fill in. Either way, whoever is helping can find things fast.",
         "**Match the help to the need.** Start small and add more as needed:",
       ],
     },
