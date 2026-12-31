@@ -61,7 +61,7 @@ export const parentRefusesHelp: Post = {
         "**Make it about you.** “Do it for my peace of mind” works surprisingly often. Many parents will accept help for their children's sake that they'd refuse for their own.",
         "**Offer a trial.** “Let's try it for a month, and if you hate it, we'll stop.” A deadline makes it feel reversible.",
         "**Bring in someone they trust.** Your parent may take advice from their doctor, a pastor or an old friend that they won't take from you. Ask their doctor to raise it at the next visit.",
-        "**Put the paperwork in place now.** While your parent can still decide for themselves, help them set up a [power of attorney](/blogs/guides/power-of-attorney-for-elderly-parent) and a health care proxy. Frame it as their choice of who speaks for them, not as taking control.",
+        "**Put the paperwork in place now.** While your parent can still decide for themselves, help them set up a [power of attorney](/blogs/guides/power-of-attorney-for-elderly-parent) and a health care proxy. Frame it as their choice of who speaks for them, not as taking control. Our guide to [what to ask aging parents](/blogs/guides/questions-to-ask-aging-parents#legal-papers) lists the legal questions to start with.",
       ],
     },
     { type: "p", text: "Expect more than one conversation. Many families need weeks or months, and a small crisis, like a minor fall, often becomes the moment a parent finally says yes." },

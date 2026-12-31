@@ -102,7 +102,7 @@ export const thingsNotToSay: Post = {
     { type: "h2", text: "How to talk to aging parents about their future" },
     {
       type: "p",
-      text: "The hardest topics (money, legal documents, end-of-life wishes) go better when they're framed as planning, not prediction. “I've been doing my own will and it made me think. Do you have yours somewhere I could find it?” is gentler than “We need to talk about what happens when you die.”",
+      text: "The hardest topics (money, legal documents, end-of-life wishes) go better when they're framed as planning, not prediction. “I've been doing my own will and it made me think. Do you have yours somewhere I could find it?” is gentler than “We need to talk about what happens when you die.” For what to cover, see our [35 questions to ask aging parents](/blogs/guides/questions-to-ask-aging-parents).",
     },
     {
       type: "p",

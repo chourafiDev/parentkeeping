@@ -202,7 +202,7 @@ export const signsParentNeedsHelp: Post = {
     },
     {
       type: "p",
-      text: "Avoid “you can't” and “you have to.” Our list of [8 things not to say to your aging parents](/blogs/guides/things-not-to-say-to-aging-parents) has better words for this talk. Expect more than one conversation.",
+      text: "Avoid “you can't” and “you have to.” Our list of [8 things not to say to your aging parents](/blogs/guides/things-not-to-say-to-aging-parents) has better words for this talk. Expect more than one conversation. When they're ready to talk, our list of [questions to ask your aging parents](/blogs/guides/questions-to-ask-aging-parents) helps you cover one area at a time.",
     },
 
     { type: "h2", text: "When it can't wait" },
