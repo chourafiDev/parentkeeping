@@ -41,6 +41,7 @@ import {
 	PRODUCT_COPY,
 	type ProductCopy,
 } from "@/lib/product-copy";
+import { breadcrumbJsonLd } from "@/lib/schema";
 import { siteUrl } from "@/lib/site-url";
 import { MIN_REVIEWS_FOR_SUMMARY } from "@/lib/social-proof";
 import { formatStoreDay } from "@/lib/store-time";
@@ -197,7 +198,8 @@ export default async function ProductPage({
 	const presale = assets.some((a) => assetStatus(a) === "presale");
 	const checkoutError =
 		typeof query.checkout_error === "string" ? query.checkout_error : null;
-	const url = `${siteUrl()}${isBundle ? "/" : PRODUCT_PATHS[product.slug]}`;
+	const path = PRODUCT_PATHS[product.slug];
+	const url = `${siteUrl()}${path}`;
 	const description =
 		product.description && textOf(product.description)
 			? product.description
@@ -323,7 +325,7 @@ export default async function ProductPage({
 		<main className="flex-1">
 			<script
 				type="application/ld+json"
-				dangerouslySetInnerHTML={jsonLdHtml(
+				dangerouslySetInnerHTML={jsonLdHtml([
 					productJsonLd({
 						title: copy.schemaName ?? name,
 						description: seoOf(data).description,
@@ -333,7 +335,8 @@ export default async function ProductPage({
 						inStock: data.sellable,
 						rating,
 					}),
-				)}
+					breadcrumbJsonLd([{ name, path }]),
+				])}
 			/>
 
 			{/* Buy box */}

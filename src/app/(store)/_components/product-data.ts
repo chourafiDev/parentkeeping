@@ -1,14 +1,12 @@
 import "server-only";
 import { headers } from "next/headers";
+import { LISTING_COUNTRIES, RETURN_POLICY } from "@/lib/schema";
 
 /** Visitor country from the edge; development can preview with ?country=GB. */
 export async function visitorCountry(devParam: unknown) {
 	if (process.env.NODE_ENV !== "production" && typeof devParam === "string") return devParam.toUpperCase();
 	return (await headers()).get("x-vercel-ip-country");
 }
-
-/** Main English-speaking markets for Google's merchant listings (the store sells worldwide). */
-const LISTING_COUNTRIES = ["US", "CA", "GB", "IE", "AU", "NZ"];
 
 /** schema.org Product (name, price, USD, availability) for search engines. */
 export function productJsonLd(p: {
@@ -50,14 +48,7 @@ export function productJsonLd(p: {
 					transitTime: { "@type": "QuantitativeValue", minValue: 0, maxValue: 0, unitCode: "DAY" },
 				},
 			},
-			// The 14-day "if it doesn't help" guarantee: refund by email, nothing to send back.
-			hasMerchantReturnPolicy: {
-				"@type": "MerchantReturnPolicy",
-				applicableCountry: LISTING_COUNTRIES,
-				returnPolicyCategory: "https://schema.org/MerchantReturnFiniteReturnWindow",
-				merchantReturnDays: 14,
-				returnFees: "https://schema.org/FreeReturn",
-			},
+			hasMerchantReturnPolicy: RETURN_POLICY,
 		},
 	};
 }

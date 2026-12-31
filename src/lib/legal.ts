@@ -53,6 +53,15 @@ export const CHECKLISTS_CRISIS_LINE = `These checklists are general information,
 export const FOOTER_LEGAL_LINE =
   "Parentkeeping makes organizing tools for families caring for an aging parent. Nothing on this site is medical, legal or financial advice.";
 
+/** The same address in parts, for the store's structured data (keep in step with OPERATOR_LINE). */
+export const OPERATOR_ADDRESS = {
+  streetAddress: "30 N Gould St Ste R",
+  addressLocality: "Sheridan",
+  addressRegion: "WY",
+  postalCode: "82801",
+  addressCountry: "US",
+};
+
 /** Who runs the store (Privacy Policy, Terms, About). */
 export const OPERATOR_LINE =
   "Parentkeeping is operated by Abdelmonaime Chourafi LLC, a Wyoming limited liability company, 30 N Gould St Ste R, Sheridan, WY 82801.";

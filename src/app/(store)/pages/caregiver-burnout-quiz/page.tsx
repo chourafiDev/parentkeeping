@@ -3,7 +3,9 @@ import { DEFAULT_SHARE_IMAGE } from "@/lib/share-image";
 import Link from "next/link";
 import { QUIZ_ARTICLE, QUIZ_INTRO, QUIZ_LINKS, QUIZ_PATH, QUIZ_SEO } from "@/lib/burnout-quiz";
 import { GENERAL_INFO_LINE } from "@/lib/legal";
+import { pageJsonLd } from "@/lib/schema";
 import { CopyBlock } from "../../_components/copy-block";
+import { jsonLdHtml } from "../../_components/product-data";
 import { container, eyebrow, media } from "../../_components/ui";
 import { BurnoutQuiz } from "./quiz";
 
@@ -20,8 +22,11 @@ export const metadata: Metadata = {
  * out of any tracking script added to the store later).
  */
 export default function BurnoutQuizPage() {
+	const jsonLd = pageJsonLd({ name: QUIZ_SEO.title, description: QUIZ_SEO.description, path: QUIZ_PATH });
+
 	return (
 		<main className="flex-1">
+			<script type="application/ld+json" dangerouslySetInnerHTML={jsonLdHtml(jsonLd)} />
 			<section className={`${container} pt-6 pb-12 md:pb-[70px]`}>
 				<div className="mx-auto grid max-w-[860px] gap-8">
 					<div className="grid justify-items-center gap-4 text-center">

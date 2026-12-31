@@ -7,6 +7,7 @@ import { MARQUEE } from "@/lib/home";
 import { HOME_SEO } from "@/lib/offer";
 import { PRODUCT_COPY } from "@/lib/product-copy";
 import { PREVIEWS_BY_PRODUCT } from "@/lib/page-previews";
+import { storeJsonLd, websiteJsonLd } from "@/lib/schema";
 import { siteUrl } from "@/lib/site-url";
 import { MIN_REVIEWS_FOR_SUMMARY } from "@/lib/social-proof";
 import { db } from "@/server/db";
@@ -228,11 +229,12 @@ export default async function HomePage({ searchParams }: PageProps<"/">) {
 			image: "/images/home/shop-free-list.webp",
 		},
 	];
-	const jsonLd = productJsonLd({
+	const { contact } = await getSettings("contact");
+	const product = productJsonLd({
 		title: SYSTEM_COPY.schemaName ?? data.system.title,
 		description: SYSTEM_COPY.seo.description,
 		price: data.system.price,
-		url: `${siteUrl()}/`,
+		url: `${siteUrl()}${PRODUCT_PATHS[BUNDLE_SLUG]}`,
 		image: data.system.image,
 		inStock: data.system.sellable,
 		rating:
@@ -240,6 +242,7 @@ export default async function HomePage({ searchParams }: PageProps<"/">) {
 				? { average: systemReviews.average, count: systemReviews.count }
 				: null,
 	});
+	const jsonLd = [storeJsonLd(contact), websiteJsonLd(), product];
 
 	return (
 		<main className="flex-1">

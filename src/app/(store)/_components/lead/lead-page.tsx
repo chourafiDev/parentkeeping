@@ -3,13 +3,14 @@ import path from "node:path";
 import { cookies } from "next/headers";
 import { VARIANT_COOKIE } from "@/lib/catalog";
 import type { LeadMagnet } from "@/lib/lead-magnets";
+import { pageJsonLd } from "@/lib/schema";
 import { cn } from "@/lib/utils";
 import { needsOptIn } from "@/server/services/subscribers";
 import { CopyBlock } from "../copy-block";
 import { FaqList } from "../faq-list";
 import { DocMockup } from "../home/doc-mockup";
 import { InsideGrid } from "../inside-grid";
-import { visitorCountry } from "../product-data";
+import { jsonLdHtml, visitorCountry } from "../product-data";
 import { container, eyebrow, media, sectionTitle } from "../ui";
 import { LeadForm } from "./lead-form";
 
@@ -31,9 +32,16 @@ export async function LeadMagnetPage({ magnet, searchParams }: { magnet: LeadMag
 	const optIn = needsOptIn(country);
 	const error = typeof searchParams.error === "string" ? searchParams.error : null;
 	const tilts = [-5, 3, -2];
+	const jsonLd = pageJsonLd({
+		name: magnet.seo.title,
+		description: magnet.seo.description,
+		path: magnet.path,
+		mainEntity: { "@type": "DigitalDocument", name: magnet.h1, description: magnet.seo.description, encodingFormat: "application/pdf", isAccessibleForFree: true },
+	});
 
 	return (
 		<main className="flex-1">
+			<script type="application/ld+json" dangerouslySetInnerHTML={jsonLdHtml(jsonLd)} />
 			<section id="signup" className={`${container} scroll-mt-28 py-12 md:pb-[70px]`}>
 				<div className="grid items-center gap-8 md:grid-cols-2 lg:gap-[60px]">
 					<div className="grid gap-5">

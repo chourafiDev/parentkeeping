@@ -7,6 +7,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BLOG, BLOG_PATH, formatPostDate, getPost, PILLAR, type Post, POSTS, postPath } from "@/lib/blog";
 import { AUTHOR } from "@/lib/blog/author";
+import { articleCredits, breadcrumbJsonLd } from "@/lib/schema";
 import { siteUrl } from "@/lib/site-url";
 import { PostBody } from "../../../_components/blog/post-body";
 import { PostCard } from "../../../_components/blog/post-card";
@@ -81,21 +82,16 @@ export default async function GuidePage({ params }: PageProps<"/blogs/guides/[sl
 			"@type": "BlogPosting",
 			headline: post.title,
 			description: post.seo.description,
+			...(post.cover && { image: `${siteUrl()}/images/blog/${post.cover.file}` }),
 			datePublished: post.publishedAt,
 			dateModified: post.updatedAt ?? post.publishedAt,
 			mainEntityOfPage: url,
-			author: { "@type": "Organization", name: AUTHOR.name, url: `${siteUrl()}${AUTHOR.url}`, brand: { "@type": "Brand", name: "Parentkeeping" } },
-			publisher: { "@type": "Organization", name: "Parentkeeping", url: siteUrl() },
+			...articleCredits(),
 		},
-		{
-			"@context": "https://schema.org",
-			"@type": "BreadcrumbList",
-			itemListElement: [
-				{ "@type": "ListItem", position: 1, name: "Home", item: `${siteUrl()}/` },
-				{ "@type": "ListItem", position: 2, name: BLOG.title, item: `${siteUrl()}${BLOG_PATH}` },
-				{ "@type": "ListItem", position: 3, name: post.title, item: url },
-			],
-		},
+		breadcrumbJsonLd([
+			{ name: BLOG.title, path: BLOG_PATH },
+			{ name: post.title, path: postPath(post.slug) },
+		]),
 		...(faq.length > 0
 			? [
 					{

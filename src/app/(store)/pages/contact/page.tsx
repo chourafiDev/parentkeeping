@@ -2,7 +2,9 @@ import { Mail, MapPin, Phone } from "lucide-react";
 import type { Metadata } from "next";
 import { DEFAULT_SHARE_IMAGE } from "@/lib/share-image";
 import Link from "next/link";
+import { breadcrumbJsonLd, pageJsonLd } from "@/lib/schema";
 import { getSettings } from "@/server/queries/settings";
+import { jsonLdHtml } from "../../_components/product-data";
 import { container, eyebrow } from "../../_components/ui";
 import { ContactForm } from "./contact-form";
 
@@ -19,9 +21,14 @@ export const metadata: Metadata = {
 
 export default async function ContactPage() {
 	const { contact } = await getSettings("contact");
+	const jsonLd = [
+		pageJsonLd({ type: "ContactPage", name: TITLE, description: DESCRIPTION, path: PATH, about: true }),
+		breadcrumbJsonLd([{ name: TITLE, path: PATH }]),
+	];
 
 	return (
 		<main className="flex-1">
+			<script type="application/ld+json" dangerouslySetInnerHTML={jsonLdHtml(jsonLd)} />
 			<div className={`${container} pt-6 pb-16 md:pb-[70px]`}>
 				<nav aria-label="Breadcrumb" className="text-body mb-6 text-[13px]">
 					<Link href="/" className="hover:text-foreground">

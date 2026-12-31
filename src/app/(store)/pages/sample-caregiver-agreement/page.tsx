@@ -19,6 +19,7 @@ import {
 	TEMPLATE_PATH,
 } from "@/lib/sample-agreement";
 import { DEFAULT_SHARE_IMAGE } from "@/lib/share-image";
+import { articleCredits, breadcrumbJsonLd } from "@/lib/schema";
 import { siteUrl } from "@/lib/site-url";
 import { PostBody } from "../../_components/blog/post-body";
 import { jsonLdHtml } from "../../_components/product-data";
@@ -63,18 +64,10 @@ export default function SampleCaregiverAgreementPage() {
 			datePublished: SAMPLE_DATES.published,
 			dateModified: SAMPLE_DATES.updated,
 			mainEntityOfPage: `${base}${SAMPLE_PATH}`,
-			author: { "@type": "Organization", name: AUTHOR.name, url: `${base}${AUTHOR.url}`, brand: { "@type": "Brand", name: "Parentkeeping" } },
-			publisher: { "@type": "Organization", name: "Parentkeeping", url: base },
+			...articleCredits(),
 			citation: SAMPLE_SOURCES.map((s) => s.url),
 		},
-		{
-			"@context": "https://schema.org",
-			"@type": "BreadcrumbList",
-			itemListElement: [
-				{ "@type": "ListItem", position: 1, name: "Home", item: `${base}/` },
-				{ "@type": "ListItem", position: 2, name: SAMPLE_H1, item: `${base}${SAMPLE_PATH}` },
-			],
-		},
+		breadcrumbJsonLd([{ name: "Sample Caregiver Agreement", path: SAMPLE_PATH }]),
 		{
 			"@context": "https://schema.org",
 			"@type": "FAQPage",

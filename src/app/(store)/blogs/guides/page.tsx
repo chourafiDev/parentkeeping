@@ -1,8 +1,11 @@
 import type { Metadata } from "next";
 import { DEFAULT_SHARE_IMAGE } from "@/lib/share-image";
 import Link from "next/link";
-import { BLOG, BLOG_PATH, POSTS } from "@/lib/blog";
+import { BLOG, BLOG_PATH, POSTS, postPath } from "@/lib/blog";
+import { breadcrumbJsonLd, pageJsonLd } from "@/lib/schema";
+import { siteUrl } from "@/lib/site-url";
 import { PostCard } from "../../_components/blog/post-card";
+import { jsonLdHtml } from "../../_components/product-data";
 import { container, sectionSubtitle } from "../../_components/ui";
 
 export const metadata: Metadata = {
@@ -14,8 +17,23 @@ export const metadata: Metadata = {
 
 /** Blog index in Glozin's blog grid. */
 export default function GuidesPage() {
+	const jsonLd = [
+		pageJsonLd({
+			type: "CollectionPage",
+			name: BLOG.seo.title,
+			description: BLOG.seo.description,
+			path: BLOG_PATH,
+			mainEntity: {
+				"@type": "ItemList",
+				itemListElement: POSTS.map((post, i) => ({ "@type": "ListItem", position: i + 1, name: post.title, url: `${siteUrl()}${postPath(post.slug)}` })),
+			},
+		}),
+		breadcrumbJsonLd([{ name: BLOG.title, path: BLOG_PATH }]),
+	];
+
 	return (
 		<main className="flex-1">
+			<script type="application/ld+json" dangerouslySetInnerHTML={jsonLdHtml(jsonLd)} />
 			<div className={`${container} pt-6 pb-12 md:pb-[70px]`}>
 				<nav aria-label="Breadcrumb" className="text-body mb-6 text-[13px]">
 					<Link href="/" className="hover:text-foreground">
