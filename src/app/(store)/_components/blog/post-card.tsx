@@ -3,7 +3,7 @@ import { excerpt, formatPostDate, type Post, postPath } from "@/lib/blog";
 import { cn } from "@/lib/utils";
 import { PostCover } from "./post-cover";
 
-/** Glozin blog card: photo, category pill, title, excerpt, "Post by … date". */
+/** Glozin blog card: photo, category pill, title, "Post by … date". The compact one swaps the pill for an excerpt. */
 export function PostCard({ post, compact = false }: { post: Post; compact?: boolean }) {
 	const href = postPath(post.slug);
 	return (
@@ -19,7 +19,7 @@ export function PostCard({ post, compact = false }: { post: Post; compact?: bool
 					{post.title}
 				</Link>
 			</h3>
-			<p className={cn("text-body", compact ? "text-[14px] leading-relaxed" : "text-[16px] leading-[1.7]")}>{excerpt(post)}</p>
+			{compact && <p className="text-body text-[14px] leading-relaxed">{excerpt(post)}</p>}
 			<p className={cn("text-body", compact ? "text-[13px]" : "text-[15px]")}>
 				Post by <span className="text-primary font-medium">Parentkeeping</span>
 				<span className="ml-3">{formatPostDate(post.publishedAt)}</span>
