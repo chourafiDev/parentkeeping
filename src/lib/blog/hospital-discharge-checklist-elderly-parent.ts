@@ -161,7 +161,7 @@ export const hospitalDischarge: Post = {
     },
     {
       type: "p",
-      text: "Follow the warning signs on the discharge sheet, and call the number on it when something doesn't seem right. Call 911 for trouble breathing, chest pain, signs of a stroke, a serious fall, or if you can't wake your parent.",
+      text: "Follow the warning signs on the discharge sheet, and call the number on it when something doesn't seem right. Call 911 for trouble breathing, chest pain, signs of a stroke, a serious fall, or if you can't wake your parent. Here's [what to do right after a fall](/blogs/guides/elderly-parent-keeps-falling#what-to-do-right-after-a-fall).",
     },
     {
       type: "p",
