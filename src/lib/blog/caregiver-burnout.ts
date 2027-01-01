@@ -153,7 +153,7 @@ export const caregiverBurnout: Post = {
     { type: "h3", text: "4. Hold one family meeting" },
     {
       type: "p",
-      text: "Put every job and every cost on the table, and split them out loud: who takes which job, who pays what, and how you'll count time as well as money. Siblings who live far away can take the phone and paperwork jobs.",
+      text: "Put every job and every cost on the table, and split them out loud: who takes which job, who pays what, and how you'll count time as well as money. Siblings who live far away can take the phone and paperwork jobs. If you've asked and nothing changes, here's [what to say when siblings won't help](/blogs/guides/siblings-not-helping-with-elderly-parents).",
     },
     { type: "h3", text: "5. Book real time off" },
     {

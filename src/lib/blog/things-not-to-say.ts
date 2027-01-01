@@ -84,7 +84,7 @@ export const thingsNotToSay: Post = {
     { type: "p", text: "**Say instead:** “We all want to make this work for you. What matters most to you?”" },
     {
       type: "p",
-      text: "Get on the same page as your siblings first, in a separate conversation: who's worried about what, who'll take which jobs, how costs will split. Then talk to your parent as a family that has its act together, not a committee that has already voted.",
+      text: "Get on the same page as your siblings first, in a separate conversation: who's worried about what, who'll take which jobs, how costs will split. Then talk to your parent as a family that has its act together, not a committee that has already voted. If a brother or sister won't take part, start with [these scripts for asking siblings to help](/blogs/guides/siblings-not-helping-with-elderly-parents#what-to-say-to-a-sibling-who-isnt-helping).",
     },
     { type: "h2", text: "How to talk to elderly parents about accepting help" },
     { type: "p", text: "A few principles hold across every conversation:" },

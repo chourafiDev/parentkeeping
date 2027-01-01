@@ -127,7 +127,7 @@ export const costOfInHomeCare: Post = {
     },
     {
       type: "p",
-      text: "**4. The family.** This is where it gets hard. In many families, one sibling gives the time, another gives money, and a third gives neither. Nobody has written any of it down.",
+      text: "**4. The family.** This is where it gets hard. In many families, one sibling gives the time, another gives money, and a third gives neither. Nobody has written any of it down. If you're the one giving the time, see [what to do when siblings won't help](/blogs/guides/siblings-not-helping-with-elderly-parents).",
     },
     {
       type: "p",
