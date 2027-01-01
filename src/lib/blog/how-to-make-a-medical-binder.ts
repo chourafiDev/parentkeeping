@@ -138,7 +138,7 @@ export const medicalBinderGuide: Post = {
         "**The binder** stays where your parent lives, in a spot every helper knows, such as the kitchen counter or by the phone.",
         "**The summary page and medication list** also go in your bag or on your phone. The National Institute on Aging suggests [one copy at home and one in a wallet or purse](https://www.nia.nih.gov/health/medicines-and-medication-management/taking-medicines-safely-you-age).",
         "**One other person**, such as a sibling, gets a copy of the key pages in case you can't be reached.",
-        "**It goes along** to every appointment and hospital visit. MedlinePlus advises bringing [a complete medicine list each time](https://medlineplus.gov/ency/patientinstructions/000952.htm).",
+        "**It goes along** to every appointment and hospital visit. MedlinePlus advises bringing [a complete medicine list each time](https://medlineplus.gov/ency/patientinstructions/000952.htm). If your parent is admitted, add the [questions to ask before discharge](/blogs/guides/hospital-discharge-checklist-elderly-parent#questions-to-ask-before-discharge).",
       ],
     },
 

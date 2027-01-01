@@ -88,7 +88,7 @@ export const medicareHomeHealth: Post = {
     {
       type: "ol",
       items: [
-        "**Ask the doctor or hospital discharge planner.** Say: “Does Dad qualify for Medicare home health care?” They'll arrange the in-person visit and the referral.",
+        "**Ask the doctor or hospital discharge planner.** Say: “Does Dad qualify for Medicare home health care?” They'll arrange the in-person visit and the referral. If your parent is in the hospital now, our [hospital discharge checklist](/blogs/guides/hospital-discharge-checklist-elderly-parent) has the other questions to ask.",
         "**Choose a Medicare-certified agency.** You can choose the agency yourself. Compare agencies with Medicare's [Care Compare tool](https://www.medicare.gov/care-compare/).",
         "**Be there for the first visit.** The nurse will assess your parent and write up the care plan. Share medications, recent hospital stays and what's hard at home.",
         "**Keep the paperwork together.** The care plan, visit notes, medication changes and any Medicare letters all belong in one place.",

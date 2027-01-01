@@ -96,7 +96,7 @@ export const manageMultipleMedications: Post = {
     },
     {
       type: "p",
-      text: "After any hospital stay, ask for the discharge medication list and go through it with the pharmacist before restarting the old routine. Hospital stays are a common time for medications to change.",
+      text: "After any hospital stay, ask for the discharge medication list and go through it with the pharmacist before restarting the old routine. Hospital stays are a common time for medications to change. Our guide to [bringing a parent home from the hospital](/blogs/guides/hospital-discharge-checklist-elderly-parent) covers the rest of that first week.",
     },
     { type: "h2", text: "7. Share it, so it isn't all on you" },
     { type: "p", text: "Medication tracking for parents usually falls to one sibling. That works until she's sick, traveling or simply worn out." },
