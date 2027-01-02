@@ -139,7 +139,7 @@ export const signsParentNeedsHelp: Post = {
     { type: "p", text: "**What it can mean:** slower reactions, poor vision, or confusion." },
     {
       type: "p",
-      text: "**What to do:** don't take the keys over dinner. Suggest an eye exam and a driving assessment, and set up other ways to get around before driving stops.",
+      text: "**What to do:** don't take the keys over dinner. Suggest an eye exam and a driving assessment, and set up other ways to get around before driving stops. Our guide to [when an elderly parent should stop driving](/blogs/guides/when-should-elderly-parent-stop-driving) sorts the warning signs by how urgent they are.",
     },
 
     { type: "h2", text: "9. They're pulling away from people" },

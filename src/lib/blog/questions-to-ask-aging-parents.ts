@@ -198,7 +198,7 @@ export const questionsToAskParents: Post = {
     },
     {
       type: "p",
-      text: "Question 30 is the useful one, because it makes a plan without taking the keys away. If you're worried now, a [driving rehabilitation specialist or occupational therapist](https://www.nia.nih.gov/health/safety/safe-driving-older-adults) can test your parent's skills, so the verdict doesn't come from you.",
+      text: "Question 30 is the useful one, because it makes a plan without taking the keys away. If you're worried now, a [driving rehabilitation specialist or occupational therapist](https://www.nia.nih.gov/health/safety/safe-driving-older-adults) can test your parent's skills, so the verdict doesn't come from you. Here are the [signs it's time to stop driving](/blogs/guides/when-should-elderly-parent-stop-driving#signs-your-elderly-parent-should-stop-driving).",
     },
 
     { type: "h2", text: "Wishes and family stories" },

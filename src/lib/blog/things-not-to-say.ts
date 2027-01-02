@@ -60,7 +60,7 @@ export const thingsNotToSay: Post = {
     { type: "p", text: "**Say instead:** “I'm worried about driving after dark. Would you be willing to talk to Dr. Patel about it with me?”" },
     {
       type: "p",
-      text: "A doctor or a formal driving assessment carries more weight than a son or daughter, and keeps you from being the villain. The National Institute on Aging explains [who can test an older adult's driving skills](https://www.nia.nih.gov/health/safety/safe-driving-older-adults). Have a ride plan ready before the conversation, so “no driving” doesn't mean “no going anywhere”.",
+      text: "A doctor or a formal driving assessment carries more weight than a son or daughter, and keeps you from being the villain. The National Institute on Aging explains [who can test an older adult's driving skills](https://www.nia.nih.gov/health/safety/safe-driving-older-adults). Have a ride plan ready before the conversation, so “no driving” doesn't mean “no going anywhere”. For more wording, see [how to talk to your parent about driving](/blogs/guides/when-should-elderly-parent-stop-driving#how-to-talk-to-your-parent-about-driving).",
     },
     { type: "h2", text: "6. “I don't have time for this.”" },
     {
